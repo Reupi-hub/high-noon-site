@@ -8,11 +8,11 @@ const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 // Brand, store names, town signs and gun names stay in Latin. Arabic copy reviewed by: (pending native review).
 const LANG = document.documentElement.lang === 'ar' ? 'ar' : 'en';
 const AR = {
-ribbon: '13 ديسمبر', hero_tag: '★ اسحب أسرع · عِش أطول ★', soon_on: 'يصدر 13 ديسمبر على',
-hero_note: 'ستصلك برقية عند الظهيرة.<b>↓</b>', note_when: 'يصدر {when} بتوقيتك.<b>↓</b>',
-cd_label: 'الإطلاق: 13 ديسمبر 2026، عند الظهيرة بتوقيت باريس', cd_k: 'الإطلاق بعد', cd_d: 'أيام', cd_h: 'ساعات', cd_m: 'دقائق', cd_s: 'ثوانٍ',
-beta_tag: 'الإطلاق', beta_k: 'إطلاق اللعبة', beta_h: 'High Noon ينطلق في 13 ديسمبر.', beta_status: 'مفتوح للجميع',
-beta_p: 'انتهت البيتا. شكراً لأول المختبرين الذين تبارزوا منذ 31 أكتوبر. في 13 ديسمبر، يُفتح High Noon للجميع على iPhone و Android، مجاناً.',
+ribbon: '12 ديسمبر', hero_tag: '★ اسحب أسرع · عِش أطول ★', soon_on: 'يصدر 12 ديسمبر على',
+hero_note: 'ستصلك برقية لحظة الإطلاق.<b>↓</b>', note_when: 'يصدر {when} بتوقيتك.<b>↓</b>',
+cd_label: 'الإطلاق: 12 ديسمبر 2026، الساعة 3 مساءً بتوقيت باريس', cd_k: 'الإطلاق بعد', cd_d: 'أيام', cd_h: 'ساعات', cd_m: 'دقائق', cd_s: 'ثوانٍ',
+beta_tag: 'الإطلاق', beta_k: 'إطلاق اللعبة', beta_h: 'High Noon ينطلق في 12 ديسمبر.', beta_status: 'مفتوح للجميع',
+beta_p: 'انتهت البيتا. شكراً لأول المختبرين الذين تبارزوا منذ 31 أكتوبر. في 12 ديسمبر، يُفتح High Noon للجميع على iPhone و Android، مجاناً.',
 beta_cta: 'انضم إلى قائمة الإطلاق ←', beta_discord: 'انضم إلى المجتمع', beta_note: 'مجاناً على iOS و Android · <a href="beta.html">عن البيتا</a>',
 duel_k: 'ما ينتظرك', duel_h: 'بارِز.<br>اكسب.<br>تسلّق.',
 beat1_h: 'بارِز العالم كلّه.', beat1_p: 'مبارزات 1 ضد 1 مع خارجين عن القانون من كل مكان. اربح الذهب والغنائم وارتقِ في التصنيف.',
@@ -26,9 +26,9 @@ ranked_k: 'التصنيف · المواسم', ranked_h: 'تسلّق السلّم
 season: 'الموسم الرابع', top_guns: 'أفضل المسلّحين', gunslinger: 'المبارز', reward: 'المكافأة', you: 'أنت',
 board_foot: 'اربح تأخذ نقاط مكافأة. اخسر تُعِد بعضها. المواسم تُصفّر اللوحة، لا أسطورتك.',
 rookie: 'مبتدئ', vagabond: 'متشرّد', outlaw: 'طريد', marshal: 'مارشال', legend: 'أسطورة',
-wanted: '★ مطلوب ★', you_h: 'أنت.', poster_p: '13 ديسمبر، عند الظهيرة. كن في الشارع. برقية واحدة. بلا إزعاج.',
-notify_me: 'أبلغني', email_aria: 'البريد الإلكتروني', fine: '13 ديسمبر · App Store و Google Play',
-done: 'وصلت البرقية.<br>نراك عند الظهيرة.', done_confirm: 'أُرسلت البرقية.<br>أكّدها من بريدك.',
+wanted: '★ مطلوب ★', you_h: 'أنت.', poster_p: '12 ديسمبر، 3 مساءً بتوقيت باريس. كن في الشارع. برقية واحدة. بلا إزعاج.',
+notify_me: 'أبلغني', email_aria: 'البريد الإلكتروني', fine: '12 ديسمبر · App Store و Google Play',
+done: 'وصلت البرقية.<br>نراك في الشارع.', done_confirm: 'أُرسلت البرقية.<br>أكّدها من بريدك.',
 err_generic: 'حدث خطأ ما. حاول مجدداً.', err_network: 'تعذّر الوصول إلى التلغراف. حاول مجدداً.',
 discord: 'أو انضم إلى الفرقة على Discord ←',
 draw_k: 'أثبت ذلك', draw_h: 'ما مدى سرعة سحبك؟', draw_p: 'اضغط عندما يرنّ الجرس. ليس قبله.',
@@ -38,7 +38,7 @@ round_n: 'الجولة {n} — اضغط للسحب مجدداً', no_draws: 'ل�
 r_legend: 'أسطورة', r_gunslinger: 'مبارز', r_deputy: 'نائب الشريف', r_greenhorn: 'مبتدئ', r_tumbleweed: 'سلحفاة',
 privacy: 'سياسة الخصوصية', cookies: 'إعدادات ملفات الارتباط', legal: 'الإشعار القانوني',
 copy: '<span dir="ltr">© 2026 LEMON TREE.</span> علامتا App Store و Google Play التجاريتان مملوكتان لأصحابهما.',
-launching: 'يصدر 13 ديسمبر',
+launching: 'يصدر 12 ديسمبر',
 // launch day (the countdown reached zero)
 ribbon_live: 'متوفر الآن', get_on: 'حمّله من', today_on: 'يصدر اليوم على', note_live: 'إنها الظهيرة. اسحب.', note_rolling: 'إنها الظهيرة. التطبيقات في طريقها إلى المتاجر.', note_ios: 'متوفر الآن على App Store. Google Play في الطريق.', note_android: 'متوفر الآن على Google Play. App Store في الطريق.',
 poster_live: 'High Noon متوفر الآن. نراك في الشارع.', poster_rolling: 'التطبيقات في طريقها إلى المتاجر. برقية واحدة عند وصولها.',
@@ -234,9 +234,9 @@ else fail((r && r.msg) || tr('err_generic', 'Something went wrong. Try again.'))
 }
 
 // launch countdown -> at zero the page switches itself to "out now" (no redeploy needed)
-const LAUNCH = Date.parse('2026-12-13T11:00:00Z');   // Sunday December 13, 2026, 12:00 Paris time (CET = UTC+1)
-const STORE_URL = { ios: 'https://apps.apple.com/app/id6811609069', android: '' };   // empty = link not known yet: that button keeps pointing at the launch list
-// testing only, on a local server: ?now=2026-12-13T11:00:00Z previews the page at that moment (display only, nothing is stored or sent)
+const LAUNCH = Date.parse('2026-12-12T14:00:00Z');   // Saturday December 12, 2026, 15:00 Paris time (CET = UTC+1)
+const STORE_URL = { ios: 'https://apps.apple.com/app/id6811609069', android: 'https://play.google.com/store/apps/details?id=com.highnoon.reborn' };   // empty = link not known yet: that button keeps pointing at the launch list
+// testing only, on a local server: ?now=2026-12-12T14:00:00Z previews the page at that moment (display only, nothing is stored or sent)
 const nowQ = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? new URLSearchParams(location.search).get('now') : null;
 let skew = nowQ && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?Z$/.test(nowQ) && Number.isFinite(Date.parse(nowQ)) ? Date.parse(nowQ) - Date.now() : 0;
 const now = () => Date.now() + skew;
