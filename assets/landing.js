@@ -43,7 +43,9 @@ launching: 'يصدر 12 ديسمبر',
 ribbon_live: 'متوفر الآن', get_on: 'حمّله من', today_on: 'يصدر اليوم على', note_live: 'إنها الظهيرة. اسحب.', note_rolling: 'إنها الظهيرة. التطبيقات في طريقها إلى المتاجر.', note_ios: 'متوفر الآن على App Store. Google Play في الطريق.', note_android: 'متوفر الآن على Google Play. App Store في الطريق.',
 poster_live: 'High Noon متوفر الآن. نراك في الشارع.', poster_rolling: 'التطبيقات في طريقها إلى المتاجر. برقية واحدة عند وصولها.',
 fine_live: 'مجاناً على App Store و Google Play', fine_rolling: 'يصدر اليوم · App Store و Google Play', launching_live: 'متوفر الآن', download: 'حمّل', today_k: 'يصدر اليوم',
-title_live: 'High Noon — متوفر الآن على App Store و Google Play'
+title_live: 'High Noon — متوفر الآن على App Store و Google Play',
+// launch day: the form stays, for game news (still Mailchimp)
+poster_news: 'High Noon متوفر الآن. تريد الأخبار؟ مواسم وسكنات وأحداث جديدة. بلا إزعاج.', keep_posted: 'أبقني على اطلاع'
 };
 const tr = (k, en) => (LANG === 'ar' && AR[k] != null) ? AR[k] : en;
 if (LANG === 'ar') {
@@ -272,10 +274,12 @@ $$('.store').forEach(a => { const url = STORE_URL[a.dataset.store]; setT($('.sto
 const noteK = both ? ['note_live', "It's high noon. Draw."] : STORE_URL.ios ? ['note_ios', 'Out now on the App Store. Google Play is on its way.'] : STORE_URL.android ? ['note_android', 'Out now on Google Play. The App Store is on its way.'] : ['note_rolling', "It's high noon. The apps are rolling out."];
 setT(noteEl, noteK[0], noteK[1]);
 const beta = $('#beta'); if (beta) beta.hidden = true;
-setT($('#posterP'), both ? 'poster_live' : 'poster_rolling', both ? 'High Noon is out. See you in the street.' : 'The apps are rolling out to the stores. One telegram when they land.');
+setT($('#posterP'), both ? 'poster_news' : 'poster_rolling', both ? 'High Noon is out. Want the news? New seasons, skins and events. No spam.' : 'The apps are rolling out to the stores. One telegram when they land.');
 const fineEl = $('.notify .fine'), doneEl = $('.notify .done');
 if (both) {
-if (form) form.hidden = true; if (doneEl) doneEl.hidden = true; setT(fineEl, 'fine_live', 'Free on App Store & Google Play'); if (fineEl) fineEl.hidden = false;
+const signed = doneEl && !doneEl.hidden;   // signed up before 15:00: keep the thank-you, no second form
+if (form) { form.hidden = signed; setT($('button', form), 'keep_posted', 'Keep me posted'); }
+setT(fineEl, 'fine_live', 'Free on App Store & Google Play'); if (fineEl) fineEl.hidden = false;
 const heroStores = $('.hero .stores'), poster = $('.notify .poster');
 if (heroStores && poster && !$('.stores', poster)) { const c = heroStores.cloneNode(true); c.classList.add('poster-stores'); poster.insertBefore(c, fineEl || null); }
 }
