@@ -13,9 +13,20 @@
 <link rel="preload" href="../assets/fonts/rye-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/landing.css">
 <link rel="stylesheet" href="../assets/page.css">
+<link rel="stylesheet" href="../assets/nav.css?v=20261223a">
 </head>
-<body class="page">
+<body class="page has-nav">
 <div class="grain"></div>
+
+<nav class="nav" aria-label="Main menu">
+<div class="nav-in">
+<button type="button" class="nav-btn" id="navBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Menu"><i></i></button>
+<div class="nav-links" id="navLinks">
+<ul><li><a href="../#duel" data-nav="duel">The duel</a></li><li><a href="../#arsenal" data-nav="arsenal">Arsenal</a></li><li><a href="../#ranked" data-nav="ranked">Ranked</a></li></ul>
+<ul><li><a href="../patch-notes/" data-nav="patch">Patch notes</a></li><li><a href="./" data-nav="support" aria-current="page">Support</a></li></ul>
+</div>
+</div>
+</nav>
 
 <header class="top"><a class="top-mark" href="../">★ High Noon Reborn ★</a></header>
 
@@ -114,10 +125,11 @@
 <footer class="foot">
 <div class="wrap">
 <div class="foot-mark">★ High Noon Reborn ★</div>
-<nav class="foot-links"><a href="https://discord.gg/k8mKZS4XHM" target="_blank" rel="noopener noreferrer">Discord</a><a href="../support/" aria-current="page">Support</a></nav>
+<nav class="foot-links"><a href="https://discord.gg/k8mKZS4XHM" target="_blank" rel="noopener noreferrer">Discord</a><a href="../patch-notes/">Patch notes</a><a href="../support/" aria-current="page">Support</a></nav>
 <nav class="foot-legal"><a href="../privacy/">Privacy policy</a><a href="../terms/">Terms of use</a><a href="../delete-account/">Delete account</a><a href="../terms/#legal-notice">Legal notice</a><a href="mailto:contact@high-noon.co">contact@high-noon.co</a></nav>
 <p class="copy">© 2026 LEMON TREE. App Store and Google Play are trademarks of their respective owners.</p>
 </div>
 </footer>
+<script src="../assets/nav.js?v=20261223a"></script>
 </body>
 </html>

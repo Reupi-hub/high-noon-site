@@ -1,0 +1,310 @@
+{
+"app": [
+{"v": "1.0.3", "date": "2026-12-23",
+ "title": {"en": "The Fair Draw Update", "ar": "تحديث الاستلال العادل"},
+ "lede": {"en": "Fairer duels, a stronger Schofield, and a sheriff who finally teaches you how to draw.", "ar": "مبارزات أكثر عدلًا، ومسدس سكوفيلد أقوى، وشريف يعلّمك أخيرًا كيف تسحب سلاحك."},
+ "topics": [
+ {"en": "Duels", "ar": "المبارزات", "items": [
+  {"en": ["Schofield buffed.", "All three versions shoot faster and hit harder."], "ar": ["سكوفيلد أقوى.", "النسخ الثلاث تطلق أسرع وتصيب بقوة أكبر."]},
+  {"en": ["Closer opponents.", "Find Duel no longer matches players more than 500 Reward Points apart. Friend challenges have no limit."], "ar": ["خصوم أقرب إلى مستواك.", "البحث عن مبارزة لا يجمع بعد الآن بين لاعبين يفصل بينهم أكثر من 500 نقطة مكافأة. تحديات الأصدقاء بلا حد."]},
+  {"en": ["A bell you can trust.", "The start signal no longer comes late, and the bell rings the moment you can fire."], "ar": ["جرس في وقته.", "إشارة البدء لم تعد تتأخر، والجرس يدق لحظة يصبح بإمكانك الإطلاق."]},
+  {"en": ["Lasso reworked.", "A roped opponent now hangs still. If you are the one hanging, aiming up and down now matches what you see on screen."], "ar": ["تحسين اللاسو.", "الخصم المربوط يبقى معلقًا دون حركة. وإذا كنت أنت المعلّق، فالتصويب إلى الأعلى والأسفل يطابق الآن ما تراه على الشاشة."]},
+  {"en": ["Fairer bots.", "They are easier from 600 to 1,200 points, and their Shotgun hits less hard."], "ar": ["خصوم آليون أكثر عدلًا.", "أصبحوا أقل صعوبة بين 600 و1,200 نقطة، وبندقيتهم أضعف."]},
+  {"en": ["Update to play together.", "Players on 1.0.3 only duel other players on 1.0.3."], "ar": ["حدّث اللعبة لتلعبوا معًا.", "لاعبو النسخة 1.0.3 لا يبارزون إلا لاعبي النسخة نفسها."]},
+  {"en": ["No more accidental escape.", "RUN now asks you to confirm."], "ar": ["لا هروب بالخطأ.", "زر الهروب يطلب التأكيد الآن."]}]},
+ {"en": "Aiming", "ar": "التصويب", "items": [
+  {"en": ["Steadier aim.", "The same feel on every phone. Your shots are judged on what you see on screen."], "ar": ["تصويب أكثر ثباتًا.", "الإحساس نفسه على كل الهواتف. تُحتسب طلقاتك حسب ما تراه على الشاشة."]},
+  {"en": ["Clearer crosshair.", "Easier to see on the sky, the walls and your opponent."], "ar": ["علامة تصويب أوضح.", "تراها بسهولة على خلفية السماء والجدران وعلى خصمك."]},
+  {"en": ["Truer hit zones.", "They follow the outlaws' outline more closely."], "ar": ["مناطق إصابة أدق.", "تتبع شكل الخصم بدقة أكبر."]},
+  {"en": ["Sensor check.", "A message tells you when the motion sensor stops responding."], "ar": ["فحص المستشعر.", "تظهر رسالة عندما يتوقف مستشعر الحركة عن الاستجابة."]}]},
+ {"en": "Training", "ar": "التدريب", "items": [
+  {"en": ["Brand new tutorial.", "The sheriff teaches you every move in the Training Camp, then walks you through a full duel. Replay it any time from Settings."], "ar": ["شرح جديد كليًا.", "يعلّمك الشريف كل حركة في معسكر التدريب، ثم يرافقك في مبارزة كاملة. يمكنك إعادته متى شئت من الإعدادات."]},
+  {"en": ["Reverse your aim.", "New buttons in the Training Camp: left / right and up / down."], "ar": ["اعكس اتجاه التصويب.", "زرّان جديدان في معسكر التدريب: لليسار واليمين، وللأعلى والأسفل."]},
+  {"en": ["Holster warning.", "A clear message stays on screen until your phone is in place, and the sheriff explains any health lost at the bell."], "ar": ["تنبيه الجراب.", "رسالة واضحة تبقى على الشاشة حتى يصبح هاتفك في مكانه، ويشرح لك الشريف سبب أي صحة خسرتها عند الجرس."]}]},
+ {"en": "Bosses", "ar": "الزعماء", "items": [
+  {"en": ["Softer Shotgun.", "The boss's Shotgun hits deal less damage."], "ar": ["بندقية أخف.", "إصابات بندقية الزعيم تسبب ضررًا أقل."]},
+  {"en": ["Clear results.", "If a win pays nothing, the result now tells you why."], "ar": ["نتيجة واضحة.", "إذا لم يمنحك الفوز جائزة، تشرح النتيجة السبب."]}]},
+ {"en": "In town", "ar": "في البلدة", "items": [
+  {"en": ["Honest signs.", "Fighting and Busy now match what players are really doing, and busy players can't be challenged."], "ar": ["لافتات صادقة.", "حالتا «يقاتل» و«مشغول» تطابقان ما يفعله اللاعب فعلًا، ولا يمكن تحدي لاعب مشغول."]},
+  {"en": ["Lighter menu.", "Weapon skins now live in the Weapons screen."], "ar": ["قائمة أخف.", "أزياء الأسلحة أصبحت داخل شاشة الأسلحة."]},
+  {"en": ["Headhunter bounty.", "Only finishing headshots count."], "ar": ["مكافأة صياد الرؤوس.", "لا تُحتسب إلا الطلقات القاتلة في الرأس."]},
+  {"en": ["Wampum purchases.", "No more false error after a purchase that worked."], "ar": ["شراء الوامبوم.", "لا رسالة خطأ كاذبة بعد شراء ناجح."]},
+  {"en": ["Fewer reminders.", "Three at most while you are away, never at night."], "ar": ["تذكيرات أقل.", "ثلاثة كحد أقصى أثناء غيابك، ولا شيء في الليل."]},
+  {"en": ["Faster start.", "Tap the intro to skip it."], "ar": ["بداية أسرع.", "المس المقدمة لتخطيها."]}]}
+ ]},
+{"v": "1.0.1", "date": "2026-12-15",
+ "title": {"en": "Redrawn outfits, crash fixed", "ar": "أزياء بمظهر جديد وإصلاح العطل"},
+ "topics": [
+ {"en": "Android", "ar": "أندرويد", "items": [
+  {"en": ["Crash fixed.", "The game no longer closes at the end of a duel."], "ar": ["إصلاح العطل.", "اللعبة لم تعد تُغلق عند نهاية المبارزة."]},
+  {"en": ["Shots on target.", "On Android 14 and older, shots land on the crosshair."], "ar": ["طلقات في الهدف.", "على أندرويد 14 وما قبله، تصيب الطلقة موضع علامة التصويب."]},
+  {"en": ["Tablets and foldables.", "The game fills the screen."], "ar": ["الأجهزة اللوحية والقابلة للطي.", "اللعبة تملأ الشاشة."]}]},
+ {"en": "iPhone", "ar": "آيفون", "items": [
+  {"en": ["Motion sensor.", "It no longer relies on the compass. On some iPhones the aim did not respond, or drifted to one side."], "ar": ["مستشعر الحركة.", "لم يعد يعتمد على البوصلة. على بعض هواتف آيفون لم يكن التصويب يستجيب، أو كان ينحرف إلى جهة واحدة."]}]},
+ {"en": "Everyone", "ar": "للجميع", "items": [
+  {"en": ["New look.", "The 12 shop outfits have been redrawn."], "ar": ["مظهر جديد.", "أُعيد رسم أزياء المتجر الاثني عشر."]},
+  {"en": ["Steadier centre.", "Your aim starts from a better position when the phone is held almost flat."], "ar": ["مركز أكثر ثباتًا.", "يبدأ تصويبك من وضع أفضل عندما يكون الهاتف شبه مسطّح."]},
+  {"en": ["Leaving mid-duel.", "Leaving the app during an online duel counts as a forfeit."], "ar": ["الخروج أثناء المبارزة.", "الخروج من التطبيق أثناء مبارزة عبر الإنترنت يُعدّ انسحابًا."]},
+  {"en": ["Daily bounty.", "The progress bar fills up, and a collected bounty shows when the next one arrives."], "ar": ["مكافأة اليوم.", "شريط التقدّم يمتلئ، والمكافأة المستلمة تُظهر موعد التالية."]},
+  {"en": ["Tutorial.", "The dynamite duel can no longer get stuck."], "ar": ["الشرح.", "مبارزة الديناميت لم تعد تعلق."]},
+  {"en": ["Large text.", "A large text size on your phone no longer breaks the menus."], "ar": ["الخط الكبير.", "حجم الخط الكبير في الهاتف لم يعد يُفسد القوائم."]}]}
+ ]},
+{"v": "1.0.0", "date": "2026-12-12",
+ "title": {"en": "High Noon Reborn is out", "ar": "High Noon Reborn متوفرة الآن"},
+ "lede": {"en": "The first version on the App Store and Google Play. Free, for everyone.", "ar": "النسخة الأولى على App Store وGoogle Play. مجانية وللجميع."}}
+],
+"seasons": [
+{"id": "4", "title": {"en": "Season 4", "ar": "الموسم الرابع"}, "when": {"en": "May to September 2026", "ar": "من مايو إلى سبتمبر 2026"}, "notes": [
+ {"v": "4.0.3", "date": "2026-09-13", "title": {"en": "Duels count for both players", "ar": "المبارزات تُحتسب لكلا اللاعبين"}, "topics": [
+  {"en": "Duels", "ar": "المبارزات", "items": [
+   {"en": ["Both players count.", "Achievements, win streaks, weapon kills and used items are now recorded for the two duelists. Before, only the first to finish got them."], "ar": ["لكلا اللاعبين.", "الإنجازات وسلسلة الانتصارات وقتلات السلاح والأدوات المستخدمة تُسجَّل الآن للطرفين. في السابق كانت تُسجَّل لأول من ينهي المبارزة فقط."]},
+   {"en": ["The right weapon.", "Kills go to the weapon you really fought with, even if you swapped it before the duel."], "ar": ["السلاح الصحيح.", "تُحتسب القتلات للسلاح الذي قاتلت به فعلًا، حتى لو بدّلته قبل المبارزة."]},
+   {"en": ["Matchmaking fixed.", "No more stuck Wanted screen, and the recap tells you when an opponent ran away or disconnected."], "ar": ["إصلاح البحث عن خصم.", "لن تعلق بعد الآن في شاشة «مطلوب»، والملخص يخبرك عندما يهرب الخصم أو ينقطع اتصاله."]}]},
+  {"en": "Items and shop", "ar": "الأدوات والمتجر", "items": [
+   {"en": ["Items fixed.", "Heal and dynamite are properly used up, and an item no longer fires by itself."], "ar": ["إصلاح الأدوات.", "يُخصم العلاج والديناميت بشكل صحيح، ولم تعد الأداة تُستخدم من تلقاء نفسها."]},
+   {"en": ["Arabic.", "The duel screen is no longer mirrored."], "ar": ["العربية.", "شاشة المبارزة لم تعد معكوسة."]},
+   {"en": ["Shop and friends.", "The Skin of the Day can be bought from the grid, and duel requests no longer expire at once."], "ar": ["المتجر والأصدقاء.", "يمكن شراء زيّ اليوم من قائمة المتجر، وطلبات المبارزة لم تعد تنتهي فورًا."]}]}]},
+ {"v": "4.0.2", "date": "2026-06-02", "title": {"en": "No more limit on bot points", "ar": "لا حد لنقاط الخصوم الآليين"}, "topics": [
+  {"en": "Bots", "ar": "الخصوم الآليون", "items": [
+   {"en": ["No limit.", "The 200-point limit against bots is gone. Each win against a bot pays slightly less."], "ar": ["بلا حد.", "أُلغي حد 200 نقطة ضد الخصوم الآليين. كل فوز عليهم يمنح نقاطًا أقل قليلًا."]},
+   {"en": ["New names.", "Bots have a new list of names."], "ar": ["أسماء جديدة.", "حصل الخصوم الآليون على قائمة أسماء جديدة."]}]}]},
+ {"v": "4.0", "date": "2026-05-30", "title": {"en": "Season 4 is live", "ar": "انطلاق الموسم الرابع"}, "topics": [
+  {"en": "A new season", "ar": "موسم جديد", "items": [
+   {"en": ["Fresh start.", "Everyone goes back to level 1 and rank 0. Skins stay yours, and leftover Gold became Wampum."], "ar": ["بداية جديدة.", "يعود الجميع إلى المستوى 1 والرتبة 0. الأزياء تبقى لك، والذهب المتبقي تحوّل إلى وامبوم."]},
+   {"en": ["Season 3 rewards.", "The Top 50, Top 10 and Top 3 received their exclusive skins."], "ar": ["جوائز الموسم الثالث.", "حصل أفضل 50 وأفضل 10 وأفضل 3 لاعبين على أزيائهم الحصرية."]}]},
+  {"en": "New", "ar": "الجديد", "items": [
+   {"en": ["Four new skins.", "Stagecoach Driver, Pinkerton, Aztec Outlaw and the Legendary Gravewalker."], "ar": ["أربعة أزياء جديدة.", "سائق العربة، ومحقّق بينكرتون، والخارج عن القانون الأزتيكي، وسائر القبور الأسطوري."]},
+   {"en": ["OG Shotgun.", "A new weapon: faster shots, less damage each."], "ar": ["بندقية OG.", "سلاح جديد: طلقات أسرع وضرر أقل لكل طلقة."]},
+   {"en": ["Sundown Showdown.", "Double Gold, XP and Reward Points for 30 minutes, every day."], "ar": ["مواجهة الغروب.", "ضعف الذهب وXP ونقاط المكافأة لمدة 30 دقيقة كل يوم."]},
+   {"en": ["Skin of the Day.", "A retired skin comes back to the shop for 24 hours."], "ar": ["زيّ اليوم.", "زيّ قديم يعود إلى المتجر لمدة 24 ساعة."]},
+   {"en": ["Accessories.", "The cigarette, the cigar and the pipe."], "ar": ["الإكسسوارات.", "السيجارة والسيجار والغليون."]}]},
+  {"en": "Improved", "ar": "التحسينات", "items": [
+   {"en": ["Nine weapons rebalanced.", "Clearer roles and much lower prices."], "ar": ["إعادة موازنة تسعة أسلحة.", "أدوار أوضح وأسعار أقل بكثير."]},
+   {"en": ["Daily Bounty twice a day.", "It now refreshes every 12 hours."], "ar": ["مكافأة اليوم مرتين يوميًا.", "تتجدد الآن كل 12 ساعة."]},
+   {"en": ["Easier achievements.", "The first tiers come earlier."], "ar": ["إنجازات أسهل.", "الدرجات الأولى أصبحت أقرب."]},
+   {"en": ["Fairer ranking.", "Bots rebalanced at every level, fairer gains and gentler losses."], "ar": ["تصنيف أكثر عدلًا.", "إعادة موازنة الخصوم الآليين في كل المستويات، ومكاسب أعدل وخسائر أخف."]}]}]}
+]},
+{"id": "3", "title": {"en": "Season 3", "ar": "الموسم الثالث"}, "when": {"en": "April to May 2026", "ar": "من أبريل إلى مايو 2026"}, "notes": [
+ {"v": "3.2.1", "date": "2026-05-25", "title": {"en": "The Ladder Bites Back", "ar": "السلّم يردّ الضربة"}, "topics": [
+  {"en": "Bots", "ar": "الخصوم الآليون", "items": [
+   {"en": ["Tougher at the top.", "Above about 1,500 Reward Points, bots draw faster, aim better and land more headshots the higher you climb."], "ar": ["أقوى في القمة.", "فوق 1,500 نقطة مكافأة تقريبًا، كلما صعدت أصبح الخصوم الآليون أسرع في الاستلال وأدق في التصويب وأكثر إصابة للرأس."]},
+   {"en": ["Never superhuman.", "Their aim is capped at the level of a real top player."], "ar": ["ليسوا خارقين.", "دقتهم محدودة بمستوى أفضل اللاعبين الحقيقيين."]},
+   {"en": ["Low and mid ranks.", "Nothing changes there."], "ar": ["المراتب الدنيا والمتوسطة.", "لا شيء يتغير فيها."]}]}]},
+ {"v": "3.2.0", "date": "2026-05-25", "title": {"en": "The Fair Fight Update", "ar": "تحديث القتال العادل"}, "topics": [
+  {"en": "Duels", "ar": "المبارزات", "items": [
+   {"en": ["Matchmaking respects your level.", "Your opponent is always within 500 Reward Points of you. If nobody is free, a bot steps in."], "ar": ["البحث يحترم مستواك.", "خصمك دائمًا ضمن 500 نقطة مكافأة منك. إن لم يتوفر أحد، يتقدم خصم آلي."]},
+   {"en": ["Bot wins count.", "Beating a bot is no longer recorded as a defeat."], "ar": ["الفوز على الخصم الآلي يُحتسب.", "لم يعد يُسجَّل كهزيمة."]},
+   {"en": ["Real heals.", "An opponent's health bar now shows the exact amount healed."], "ar": ["علاج حقيقي.", "شريط صحة الخصم يعرض الآن مقدار العلاج الفعلي."]},
+   {"en": ["The bosses are back.", "And the bugs that came with them are fixed."], "ar": ["عودة الزعماء.", "مع إصلاح الأخطاء التي رافقتهم."]}]},
+  {"en": "Weapons", "ar": "الأسلحة", "items": [
+   {"en": ["Shotgun damage matches the shop.", "Silver and Gold now truly hit harder than the base version."], "ar": ["ضرر البندقية يطابق المتجر.", "النسختان الفضية والذهبية أقوى فعلًا من النسخة الأساسية."]}]},
+  {"en": "Rewards", "ar": "الجوائز", "items": [
+   {"en": ["Bot points without limit.", "The limit of 100 Reward Points a day is gone."], "ar": ["نقاط بلا حد ضد الخصوم الآليين.", "أُلغي حد 100 نقطة مكافأة في اليوم."]},
+   {"en": ["Every PvP win pays.", "Beating the same opponent again gives points too."], "ar": ["كل فوز على لاعب يُكافأ.", "حتى الفوز مجددًا على الخصم نفسه يمنح نقاطًا."]},
+   {"en": ["Mystery Bag.", "It drops more often after a victory."], "ar": ["الحقيبة الغامضة.", "تظهر أكثر بعد الفوز."]}]}]},
+ {"v": "3.1.9", "date": "2026-05-22", "title": {"en": "Matchmaking and reward fixes", "ar": "إصلاح البحث عن خصم والجوائز"}, "topics": [
+  {"en": "Fixed", "ar": "الإصلاحات", "items": [
+   {"en": ["Duels.", "Fixes for the matchmaking, battle and reward problems of the previous days."], "ar": ["المبارزات.", "إصلاحات لمشاكل البحث عن خصم والقتال والجوائز في الأيام السابقة."]}]}]},
+ {"v": "3.1.5", "date": "2026-05-20", "title": {"en": "Bots match your rank", "ar": "الخصوم الآليون يناسبون رتبتك"}, "topics": [
+  {"en": "Duels", "ar": "المبارزات", "items": [
+   {"en": ["Bots at your level.", "The higher you climb, the faster they draw and the straighter they shoot."], "ar": ["خصوم آليون بمستواك.", "كلما ارتفعت رتبتك، صاروا أسرع في الاستلال وأدق في التصويب."]},
+   {"en": ["No more interruption.", "The sign-in screen no longer covers your duel."], "ar": ["لا مقاطعة بعد الآن.", "شاشة تسجيل الدخول لم تعد تغطي مبارزتك."]},
+   {"en": ["Fairer ranking.", "Beating the same player over and over no longer gives Reward Points. You still keep the Gold and XP."], "ar": ["تصنيف أكثر عدلًا.", "هزيمة اللاعب نفسه مرارًا لم تعد تمنح نقاط مكافأة. تحتفظ بالذهب وXP."]}]}]},
+ {"v": "3.1.2", "date": "2026-05-19", "title": {"en": "Duel results fixed", "ar": "إصلاح نتائج المبارزات"}, "topics": [
+  {"en": "Fixed", "ar": "الإصلاحات", "items": [
+   {"en": ["Wins are recorded.", "The end screen and your match history always agree, against players and bots."], "ar": ["الانتصارات تُسجَّل.", "شاشة النهاية وسجل المبارزات يتطابقان دائمًا، ضد اللاعبين والخصوم الآليين."]},
+   {"en": ["Instant update.", "Gold, XP, Daily Bounty and world rank refresh right after a duel."], "ar": ["تحديث فوري.", "يُحدَّث الذهب وXP ومكافأة اليوم والترتيب العالمي مباشرة بعد المبارزة."]},
+   {"en": ["Clean lobby.", "The cooldown bar and reload messages no longer stay on screen after a duel."], "ar": ["ردهة نظيفة.", "شريط الانتظار ورسائل التلقيم لم تعد تبقى على الشاشة بعد المبارزة."]}]}]},
+ {"v": "3.1.0", "date": "2026-04-28", "title": {"en": "New lobby, new menus", "ar": "ردهة جديدة وقوائم جديدة"}, "topics": [
+  {"en": "New", "ar": "الجديد", "items": [
+   {"en": ["A rebuilt town.", "New lobby background, new splash screen, new Character menu."], "ar": ["بلدة أُعيد بناؤها.", "خلفية جديدة للردهة، وشاشة بداية جديدة، وقائمة شخصية جديدة."]},
+   {"en": ["Skins.", "Swipe through them, with new tabs and new cards."], "ar": ["الأزياء.", "تصفّحها بالسحب، مع أقسام وبطاقات جديدة."]},
+   {"en": ["Achievements.", "Tiers, a progress bar and claim animations."], "ar": ["الإنجازات.", "درجات وشريط تقدّم وحركات عند الاستلام."]},
+   {"en": ["Leaderboard.", "See your opponents' skins, and a Friends tab."], "ar": ["المتصدرون.", "شاهد أزياء خصومك، مع قسم للأصدقاء."]}]},
+  {"en": "Fixed", "ar": "الإصلاحات", "items": [
+   {"en": ["Settings.", "No more black screen from the Character menu."], "ar": ["الإعدادات.", "لا شاشة سوداء بعد الآن من قائمة الشخصية."]},
+   {"en": ["Skin purchases.", "The false \"Insufficient level\" error is gone."], "ar": ["شراء الأزياء.", "اختفى خطأ «مستوى غير كافٍ» الكاذب."]},
+   {"en": ["Before the duel.", "Hands and weapons line up on every skin, and the emote button always shows."], "ar": ["قبل المبارزة.", "اليد والسلاح في مكانهما مع كل زيّ، وزر التعبير يظهر دائمًا."]},
+   {"en": ["Crosshair.", "It no longer shakes at the edges of the screen."], "ar": ["علامة التصويب.", "لم تعد تهتز عند حواف الشاشة."]}]}]},
+ {"v": "3.0.7", "date": "2026-04-23", "title": {"en": "Bug and security fix", "ar": "إصلاح خلل وتعزيز الحماية"}, "topics": [
+  {"en": "Fixed", "ar": "الإصلاحات", "items": [
+   {"en": ["Under the hood.", "One bug fixed, and stronger protection for the game."], "ar": ["خلف الكواليس.", "إصلاح خلل واحد وحماية أقوى للعبة."]}]}]},
+ {"v": "3.0.6", "date": "2026-04-23", "title": {"en": "Fair play and player IDs", "ar": "اللعب النظيف ومعرّفات اللاعبين"}, "topics": [
+  {"en": "Fair play", "ar": "اللعب النظيف", "items": [
+   {"en": ["No time tricks.", "Changing your phone's date or time gives zero Reward Points and leads to an automatic ban."], "ar": ["لا تلاعب بالوقت.", "تغيير تاريخ الهاتف أو وقته يمنح صفر نقاط مكافأة ويؤدي إلى حظر تلقائي."]},
+   {"en": ["Player tags.", "Every player now has a unique tag. It makes friends easier to find and cheaters easier to track."], "ar": ["معرّف لكل لاعب.", "أصبح لكل لاعب معرّف فريد، يسهّل العثور على الأصدقاء وكشف الغشاشين."]}]}]},
+ {"v": "3.0.5", "date": "2026-04-22", "title": {"en": "Matchmaking and boss fixes", "ar": "إصلاح البحث عن خصم والزعماء"}, "topics": [
+  {"en": "Fixed", "ar": "الإصلاحات", "items": [
+   {"en": ["Matchmaking.", "It finds closer opponents, faster."], "ar": ["البحث عن خصم.", "يجد خصومًا أقرب إلى مستواك وبسرعة أكبر."]},
+   {"en": ["Boss health.", "The boss's health points no longer apply to real players."], "ar": ["صحة الزعيم.", "نقاط صحة الزعيم لم تعد تُطبَّق على اللاعبين الحقيقيين."]}]}]},
+ {"v": "3.0.3", "date": "2026-04-22", "title": {"en": "Ghost duels fixed", "ar": "إصلاح المبارزات الوهمية"}, "topics": [
+  {"en": "Fixed", "ar": "الإصلاحات", "items": [
+   {"en": ["Ghost duels.", "Opening the app again no longer puts you back in a finished duel, which caused double losses."], "ar": ["المبارزات الوهمية.", "إعادة فتح التطبيق لم تعد تعيدك إلى مبارزة منتهية، وهو ما كان يسبب خسارتين."]},
+   {"en": ["Experience Elixir.", "Double XP now works as displayed."], "ar": ["إكسير الخبرة.", "مضاعفة XP تعمل الآن كما هو معروض."]},
+   {"en": ["The right weapon.", "In the menu, your character now holds the weapon you equipped."], "ar": ["السلاح الصحيح.", "شخصيتك تحمل الآن في القائمة السلاح الذي جهّزته."]},
+   {"en": ["Sign-in and settings.", "Sign-in is more reliable, and Settings opens correctly."], "ar": ["الدخول والإعدادات.", "تسجيل الدخول أكثر استقرارًا، والإعدادات تفتح بشكل صحيح."]}]},
+  {"en": "Bosses", "ar": "الزعماء", "items": [
+   {"en": ["Mommy Cowboy returns.", "She was back in town every day from 12:00 to 15:00, Paris time."], "ar": ["عودة Mommy Cowboy.", "عادت إلى البلدة كل يوم من 12:00 إلى 15:00 بتوقيت باريس."]}]}]}
+]},
+{"id": "2", "title": {"en": "Season 2", "ar": "الموسم الثاني"}, "when": {"en": "March to April 2026", "ar": "من مارس إلى أبريل 2026"}, "notes": [
+ {"v": "Hotfix", "date": "2026-04-13", "title": {"en": "Potion fixes", "ar": "إصلاح العلاج"}, "topics": [
+  {"en": "Potion", "ar": "العلاج", "items": [
+   {"en": ["One use only.", "A potion can no longer be used several times in the same duel, and it now leaves your inventory."], "ar": ["استخدام واحد فقط.", "لم يعد بالإمكان استخدام العلاج عدة مرات في المبارزة نفسها، ويُخصم الآن من مخزونك."]},
+   {"en": ["No more shield.", "Shots that hit you while you heal now do their damage."], "ar": ["لا درع بعد الآن.", "الطلقات التي تصيبك أثناء العلاج تسبب ضررها الآن."]}]}]},
+ {"v": "2.6.1", "date": "2026-04-12", "title": {"en": "New home screen", "ar": "شاشة رئيسية جديدة"}, "topics": [
+  {"en": "Improved", "ar": "التحسينات", "items": [
+   {"en": ["Home screen.", "A new screen welcomes you when the game opens."], "ar": ["الشاشة الرئيسية.", "شاشة جديدة تستقبلك عند فتح اللعبة."]},
+   {"en": ["Items.", "Fixes on how items are used."], "ar": ["الأدوات.", "إصلاحات في طريقة استخدام الأدوات."]}]}]},
+ {"v": "Hotfix", "date": "2026-04-09", "title": {"en": "No more blur when reloading", "ar": "لا ضبابية أثناء التلقيم"}, "topics": [
+  {"en": "Duels", "ar": "المبارزات", "items": [
+   {"en": ["Reloading.", "The background blur added in 2.5.0 is gone."], "ar": ["التلقيم.", "أُزيلت ضبابية الخلفية التي أُضيفت في 2.5.0."]}]}]},
+ {"v": "Hotfix", "date": "2026-04-08", "title": {"en": "Shotgun and level-up fixes", "ar": "إصلاح البندقية والمستويات"}, "topics": [
+  {"en": "Fixed", "ar": "الإصلاحات", "items": [
+   {"en": ["Shotgun finishes.", "Silver and Gold show correctly in the lobby and in duels."], "ar": ["ألوان البندقية.", "الفضي والذهبي يظهران بشكل صحيح في الردهة وفي المبارزات."]},
+   {"en": ["Level up.", "Several problems fixed when you reach a new level."], "ar": ["المستوى الجديد.", "إصلاح عدة مشاكل عند بلوغ مستوى جديد."]},
+   {"en": ["Fair play.", "The last players caught exploiting the game are banned."], "ar": ["اللعب النظيف.", "حُظر آخر اللاعبين الذين استغلوا ثغرات اللعبة."]}]}]},
+ {"v": "2.5.2", "date": "2026-04-06", "title": {"en": "Early start exploit closed", "ar": "إغلاق ثغرة البدء المبكر"}, "topics": [
+  {"en": "Fair play", "ar": "اللعب النظيف", "items": [
+   {"en": ["Same start for all.", "Nobody can begin a duel before the real start any more. The cheaters we identified are banned."], "ar": ["بداية واحدة للجميع.", "لم يعد بإمكان أحد بدء المبارزة قبل وقتها. الغشاشون الذين كشفناهم محظورون."]},
+   {"en": ["Discord.", "A link to our server at launch and in the settings."], "ar": ["Discord.", "رابط إلى خادمنا عند فتح اللعبة وفي الإعدادات."]}]}]},
+ {"v": "2.5.0", "date": "2026-04-03", "title": {"en": "Bad News Bunny and the Shotgun", "ar": "Bad News Bunny والبندقية"}, "topics": [
+  {"en": "New", "ar": "الجديد", "items": [
+   {"en": ["Boss fights.", "Bad News Bunny shows up at set hours. Beat him to win a Mystery Bag. One win per visit."], "ar": ["مبارزات الزعماء.", "يظهر Bad News Bunny في أوقات محددة. اهزمه لتربح حقيبة غامضة. فوز واحد في كل زيارة."]},
+   {"en": ["The Shotgun.", "Short range, maximum damage. In steel, Silver and Gold."], "ar": ["البندقية.", "مدى قصير وضرر أقصى. بالفولاذ والفضة والذهب."]}]},
+  {"en": "Improved", "ar": "التحسينات", "items": [
+   {"en": ["Wider duels.", "Opponents now move across the full width of the screen."], "ar": ["مبارزات أوسع.", "يتحرك الخصوم الآن على عرض الشاشة كاملًا."]},
+   {"en": ["Gold counter.", "Your balance climbs before your eyes when you collect rewards."], "ar": ["عدّاد الذهب.", "يرتفع رصيدك أمام عينيك عند استلام الجوائز."]},
+   {"en": ["Fight button.", "It stays on screen on small phones."], "ar": ["زر القتال.", "يبقى ظاهرًا على الهواتف الصغيرة."]}]}]},
+ {"v": "2.4.4", "date": "2026-03-28", "title": {"en": "Duel ending fixed", "ar": "إصلاح نهاية المبارزة"}, "topics": [
+  {"en": "Fixed", "ar": "الإصلاحات", "items": [
+   {"en": ["The right result.", "A fix for duels that looked won but were counted as lost."], "ar": ["النتيجة الصحيحة.", "إصلاح للمبارزات التي تبدو فوزًا وتُحتسب خسارة."]},
+   {"en": ["Your name.", "You can now change it yourself in the game."], "ar": ["اسمك.", "يمكنك الآن تغييره بنفسك داخل اللعبة."]}]}]},
+ {"v": "2.4.1", "date": "2026-03-26", "title": {"en": "One trigger pull, one bullet", "ar": "ضغطة واحدة، رصاصة واحدة"}, "topics": [
+  {"en": "Duels", "ar": "المبارزات", "items": [
+   {"en": ["Double shot removed.", "Firing two bullets back to back with an exploit is no longer possible."], "ar": ["إزالة الطلقة المزدوجة.", "لم يعد بالإمكان إطلاق رصاصتين متتاليتين عبر ثغرة."]},
+   {"en": ["Enjoy the win.", "The screen fades to black only when you die."], "ar": ["استمتع بالفوز.", "الشاشة تصبح سوداء فقط عندما تموت."]},
+   {"en": ["Faster items.", "Items respond better, and a heal is no longer wasted at the end of a duel."], "ar": ["أدوات أسرع.", "الأدوات تستجيب بشكل أفضل، والعلاج لم يعد يضيع في نهاية المبارزة."]},
+   {"en": ["New sounds.", "For levelling up, buying and equipping gear, and reloading."], "ar": ["أصوات جديدة.", "عند بلوغ مستوى جديد، وشراء العتاد وتجهيزه، والتلقيم."]}]}]},
+ {"v": "2.4.0", "date": "2026-03-25", "title": {"en": "Call Out, Elixir and Quick Charger", "ar": "التحدي المباشر والإكسير والشاحن السريع"}, "topics": [
+  {"en": "New", "ar": "الجديد", "items": [
+   {"en": ["Call Out.", "Tap a player in the lobby and challenge them. They have 60 seconds to accept. No rewards, just honour."], "ar": ["التحدي المباشر.", "اضغط على لاعب في الردهة وتحدَّه. أمامه 60 ثانية للقبول. لا جوائز، بل الشرف وحده."]},
+   {"en": ["Experience Elixir.", "Double XP for your next 10 duels, bots included."], "ar": ["إكسير الخبرة.", "ضعف XP في مبارزاتك العشر القادمة، حتى ضد الخصوم الآليين."]},
+   {"en": ["Quick Charger.", "On your first reload, one tap loads every bullet."], "ar": ["الشاحن السريع.", "في أول تلقيم لك، نقرة واحدة تعبّئ كل الرصاصات."]}]},
+  {"en": "Improved", "ar": "التحسينات", "items": [
+   {"en": ["Duel Ledger.", "Your history shows the Reward Points won or lost in every duel."], "ar": ["سجل المبارزات.", "يعرض سجلك نقاط المكافأة التي ربحتها أو خسرتها في كل مبارزة."]},
+   {"en": ["End screen.", "The stats are now correct."], "ar": ["شاشة النهاية.", "الإحصائيات صحيحة الآن."]}]}]},
+ {"v": "2.3.3", "date": "2026-03-22", "title": {"en": "Friend list and Al Saqr", "ar": "قائمة الأصدقاء والصقر"}, "topics": [
+  {"en": "New", "ar": "الجديد", "items": [
+   {"en": ["Friend list.", "Add friends from the lobby and see when they are online."], "ar": ["قائمة الأصدقاء.", "أضف أصدقاءك من الردهة وشاهد متى يكونون متصلين."]},
+   {"en": ["Al Saqr.", "A new Legendary skin, the Falcon, with no level required."], "ar": ["الصقر.", "زيّ أسطوري جديد دون شرط مستوى."]}]},
+  {"en": "Duels", "ar": "المبارزات", "items": [
+   {"en": ["The coward's tax.", "Leaving a duel early now brings a heavy penalty."], "ar": ["ضريبة الجبان.", "ترك المبارزة قبل نهايتها يكلّفك الآن عقوبة قاسية."]},
+   {"en": ["Clearer items.", "They are bigger and no longer have borders."], "ar": ["أدوات أوضح.", "أصبحت أكبر ومن دون إطار."]}]}]},
+ {"v": "2.3.2", "date": "2026-03-20", "title": {"en": "Status signs in the lobby", "ar": "لافتات الحالة في الردهة"}, "topics": [
+  {"en": "Lobby", "ar": "الردهة", "items": [
+   {"en": ["Wooden signs.", "They tell you who is Busy and who is Fighting. Players who are offline fade to grey."], "ar": ["لافتات خشبية.", "تخبرك من هو مشغول ومن يقاتل. اللاعبون غير المتصلين يظهرون بالرمادي."]},
+   {"en": ["Instant score.", "Your points update as soon as you return to the lobby."], "ar": ["نقاط فورية.", "تُحدَّث نقاطك فور عودتك إلى الردهة."]}]},
+  {"en": "Rewards", "ar": "الجوائز", "items": [
+   {"en": ["Higher ceiling.", "The Reward Points limit goes up to 4,000."], "ar": ["سقف أعلى.", "ارتفع حد نقاط المكافأة إلى 4,000."]},
+   {"en": ["Mystery Bag.", "It now appears after you close the victory screen."], "ar": ["الحقيبة الغامضة.", "تظهر الآن بعد إغلاق شاشة الفوز."]},
+   {"en": ["Bot duels.", "Draw time and bot stats are recorded correctly."], "ar": ["مبارزات الخصوم الآليين.", "يُسجَّل زمن الاستلال وإحصائيات الخصم بشكل صحيح."]}]}]},
+ {"v": "2.3.0", "date": "2026-03-18", "title": {"en": "The Schofield and the Mystery Bag", "ar": "سكوفيلد والحقيبة الغامضة"}, "topics": [
+  {"en": "New", "ar": "الجديد", "items": [
+   {"en": ["The Schofield.", "A revolver built for speed, in steel, Silver and Gold."], "ar": ["سكوفيلد.", "مسدس صُنع للسرعة، بالفولاذ والفضة والذهب."]},
+   {"en": ["Mystery Bag.", "Win a duel and you may find one, with a random reward inside."], "ar": ["الحقيبة الغامضة.", "اربح مبارزة وقد تجد حقيبة فيها جائزة عشوائية."]}]},
+  {"en": "Improved", "ar": "التحسينات", "items": [
+   {"en": ["Smarter matchmaking.", "Opponents are chosen by reward level, not at random."], "ar": ["بحث أذكى.", "يُختار الخصوم حسب نقاط المكافأة وليس عشوائيًا."]},
+   {"en": ["Top 50.", "The Most Wanted board now shows 50 players."], "ar": ["أفضل 50.", "لوحة الأكثر طلبًا تعرض الآن 50 لاعبًا."]},
+   {"en": ["True colours.", "Your gun shows its real finish in duels."], "ar": ["ألوان حقيقية.", "يظهر سلاحك بلونه الحقيقي في المبارزات."]},
+   {"en": ["Clock trick closed.", "Changing your phone's time no longer gives extra bounties."], "ar": ["إغلاق حيلة الساعة.", "تغيير وقت الهاتف لم يعد يمنح مكافآت إضافية."]}]}]},
+ {"v": "2.1.0", "date": "2026-03-16", "title": {"en": "Disconnect and lobby fixes", "ar": "إصلاح الانقطاع والردهة"}, "topics": [
+  {"en": "Fixed", "ar": "الإصلاحات", "items": [
+   {"en": ["Disconnections.", "When an opponent disconnects, the duel ends properly and you can play again at once."], "ar": ["انقطاع الاتصال.", "عندما ينقطع اتصال الخصم، تنتهي المبارزة بشكل صحيح ويمكنك اللعب مجددًا فورًا."]},
+   {"en": ["Your cowboy.", "Your character always appears in the lobby after a duel."], "ar": ["شخصيتك.", "تظهر دائمًا في الردهة بعد المبارزة."]}]},
+  {"en": "New", "ar": "الجديد", "items": [
+   {"en": ["Gold packs.", "Gold can be bought from the lobby or the store."], "ar": ["حزم الذهب.", "يمكن شراء الذهب من الردهة أو المتجر."]}]}]},
+ {"v": "2.0", "date": "2026-03-12", "title": {"en": "The New Frontier", "ar": "الحدود الجديدة"}, "lede": {"en": "The largest update of the browser years. Every system was revisited, rebalanced or rebuilt.", "ar": "أكبر تحديث في سنوات المتصفح. كل نظام في اللعبة رُوجع أو أُعيدت موازنته أو بُني من جديد."}, "topics": [
+  {"en": "Season 2", "ar": "الموسم الثاني", "items": [
+   {"en": ["Fresh start.", "Gold, level and XP go back to zero. Your competitive score is kept."], "ar": ["بداية جديدة.", "يعود الذهب والمستوى وXP إلى الصفر. نقاطك التنافسية تبقى."]},
+   {"en": ["Season 1 badge.", "A coloured glow around your portrait shows your best Season 1 division, for ever."], "ar": ["شارة الموسم الأول.", "توهّج ملوّن حول صورتك يُظهر أفضل درجة بلغتها في الموسم الأول، إلى الأبد."]},
+   {"en": ["New ranking.", "Beating a stronger opponent pays more, and your score never goes below zero."], "ar": ["تصنيف جديد.", "الفوز على خصم أقوى يمنح أكثر، ونقاطك لا تنزل أبدًا تحت الصفر."]}]},
+  {"en": "New", "ar": "الجديد", "items": [
+   {"en": ["Daily Bounty.", "One quest a day. The longer your streak, the more Gold you earn. Miss a day and it starts again."], "ar": ["مكافأة اليوم.", "مهمة كل يوم. كلما طالت سلسلتك ربحت ذهبًا أكثر. وإذا فاتك يوم، تبدأ من جديد."]},
+   {"en": ["Player profiles.", "Tap a character in the lobby to see their rank and record."], "ar": ["ملفات اللاعبين.", "اضغط على أي شخصية في الردهة لترى رتبتها وسجلها."]},
+   {"en": ["Ten new skins.", "Across five rarities, from Common to Legendary."], "ar": ["عشرة أزياء جديدة.", "بخمس درجات ندرة، من الشائع إلى الأسطوري."]},
+   {"en": ["Levels.", "Up to level 50, with a reward every 3 levels."], "ar": ["المستويات.", "حتى المستوى 50، مع جائزة كل 3 مستويات."]}]},
+  {"en": "Improved", "ar": "التحسينات", "items": [
+   {"en": ["Gold.", "A win pays 30 and a loss 15, instead of 50 and 10."], "ar": ["الذهب.", "الفوز يمنح 30 والخسارة 15، بدلًا من 50 و10."]},
+   {"en": ["Bots.", "Five levels of difficulty that follow your rank, and more realistic movement."], "ar": ["الخصوم الآليون.", "خمسة مستويات صعوبة تتبع رتبتك، وحركة أكثر واقعية."]},
+   {"en": ["Hits.", "New hit animations, instant feedback and more precise hit zones."], "ar": ["الإصابات.", "حركات إصابة جديدة، واستجابة فورية، ومناطق إصابة أدق."]},
+   {"en": ["End screen.", "Both players side by side, with their stats and all your rewards."], "ar": ["شاشة النهاية.", "اللاعبان جنبًا إلى جنب، مع إحصائياتهما وكل جوائزك."]}]}]}
+]},
+{"id": "1", "title": {"en": "Season 1", "ar": "الموسم الأول"}, "when": {"en": "December 2025 to March 2026", "ar": "من ديسمبر 2025 إلى مارس 2026"}, "notes": [
+ {"v": "1.5.7", "date": "2026-03-02", "title": {"en": "Movement in duels, quick messages", "ar": "حركة في المبارزات ورسائل سريعة"}, "topics": [
+  {"en": "Duels", "ar": "المبارزات", "items": [
+   {"en": ["Movement.", "Characters now have movement animations during a duel."], "ar": ["الحركة.", "أصبحت للشخصيات حركات أثناء المبارزة."]},
+   {"en": ["Armed dummy.", "The training dummy now holds a gun."], "ar": ["دمية مسلّحة.", "دمية التدريب تحمل الآن سلاحًا."]},
+   {"en": ["Holster and items.", "The holster shows your real ammo, and items are bigger."], "ar": ["الجراب والأدوات.", "يعرض الجراب ذخيرتك الفعلية، والأدوات أكبر حجمًا."]}]},
+  {"en": "After the duel", "ar": "بعد المبارزة", "items": [
+   {"en": ["Quick messages.", "Send \"GG\", \"Easy\" or \"Got Lucky\" to your opponent."], "ar": ["رسائل سريعة.", "أرسل \"GG\" أو \"Easy\" أو \"Got Lucky\" إلى خصمك."]},
+   {"en": ["Bot rewards.", "Wins against bots now give Gold correctly."], "ar": ["جوائز الخصوم الآليين.", "الفوز عليهم يمنح الذهب الآن بشكل صحيح."]}]}]},
+ {"v": "Patch", "date": "2026-02-26", "title": {"en": "Quality of life", "ar": "تحسينات عامة"}, "topics": [
+  {"en": "Improved", "ar": "التحسينات", "items": [
+   {"en": ["Before the duel.", "Bigger characters, names and scores on top, and you can choose your weapon there."], "ar": ["قبل المبارزة.", "شخصيات أكبر، والأسماء والنقاط في الأعلى، ويمكنك اختيار سلاحك هناك."]},
+   {"en": ["Sensitivity.", "The maximum goes from 3 to 5."], "ar": ["الحساسية.", "ارتفع الحد الأقصى من 3 إلى 5."]}]},
+  {"en": "Fixed", "ar": "الإصلاحات", "items": [
+   {"en": ["Reloading.", "A slightly slower animation, so no bullet gets lost."], "ar": ["التلقيم.", "حركة أبطأ قليلًا حتى لا تضيع أي رصاصة."]},
+   {"en": ["Energy.", "The energy problems are solved."], "ar": ["الطاقة.", "حُلّت مشاكل الطاقة."]},
+   {"en": ["Training.", "Leaving the dummy no longer costs points."], "ar": ["التدريب.", "ترك الدمية لم يعد يكلّفك نقاطًا."]}]}]},
+ {"v": "1.5.0", "date": "2026-02-20", "title": {"en": "New steel, smoother aim", "ar": "أسلحة جديدة وتصويب أسلس"}, "topics": [
+  {"en": "Weapons", "ar": "الأسلحة", "items": [
+   {"en": ["The armoury opens.", "Each weapon has its own damage, bullets, fire rate and reload time. First in store: the Navy, in steel, Silver and Gold."], "ar": ["افتتاح الترسانة.", "لكل سلاح ضرره وعدد رصاصاته وسرعة إطلاقه وتلقيمه. الأول في المتجر: مسدس نيفي، بالفولاذ والفضة والذهب."]}]},
+  {"en": "Duels", "ar": "المبارزات", "items": [
+   {"en": ["Smoother aim.", "The gyroscope is more fluid and responsive."], "ar": ["تصويب أسلس.", "الجيروسكوب أكثر سلاسة واستجابة."]},
+   {"en": ["The long fall.", "Beaten opponents spin and fall like in the old westerns."], "ar": ["السقوط الطويل.", "الخصم المهزوم يدور ويسقط كما في أفلام الغرب القديمة."]},
+   {"en": ["Heal and dynamite.", "Heals give 30, 40 or 50 health. Dynamite deals 20, 27 or 35 damage."], "ar": ["العلاج والديناميت.", "يمنح العلاج 30 أو 40 أو 50 نقطة صحة. ويسبب الديناميت 20 أو 27 أو 35 نقطة ضرر."]}]},
+  {"en": "Ranking", "ar": "التصنيف", "items": [
+   {"en": ["Worldwide leaderboard.", "See where you stand, and meet the last 15 players online in the lobby."], "ar": ["لوحة عالمية للمتصدرين.", "اعرف ترتيبك، وشاهد في الردهة آخر 15 لاعبًا متصلًا."]},
+   {"en": ["Exact points.", "Points won and lost are now correct after every duel."], "ar": ["نقاط دقيقة.", "النقاط المكتسبة والمفقودة صحيحة الآن بعد كل مبارزة."]},
+   {"en": ["Smarter bots.", "Random names, and a difficulty that follows the higher-ranked player in the duel."], "ar": ["خصوم آليون أذكى.", "أسماء عشوائية، وصعوبة تتبع اللاعب الأعلى رتبة في المبارزة."]}]}]},
+ {"v": "1.4.2", "date": "2026-02-12", "title": {"en": "New sounds and backgrounds", "ar": "أصوات وخلفيات جديدة"}, "topics": [
+  {"en": "New", "ar": "الجديد", "items": [
+   {"en": ["Gunshots.", "Different sounds for you, your opponent and the last shot."], "ar": ["أصوات الطلقات.", "أصوات مختلفة لك ولخصمك وللطلقة الأخيرة."]},
+   {"en": ["Backgrounds.", "New scenery for the lobby and the duels."], "ar": ["الخلفيات.", "مشاهد جديدة للردهة والمبارزات."]}]},
+  {"en": "Improved", "ar": "التحسينات", "items": [
+   {"en": ["Equal health.", "Health no longer depends on your level."], "ar": ["صحة متساوية.", "الصحة لم تعد مرتبطة بمستواك."]},
+   {"en": ["Aiming.", "The inverted X axis works correctly."], "ar": ["التصويب.", "عكس محور X يعمل بشكل صحيح."]},
+   {"en": ["Always up to date.", "A message warns you when your version is too old."], "ar": ["دائمًا محدّث.", "تظهر رسالة عندما تكون نسختك قديمة."]}]}]},
+ {"v": "1.4.0", "date": "2026-02-11", "title": {"en": "Gyroscope fixed", "ar": "إصلاح الجيروسكوب"}, "topics": [
+  {"en": "Fixed", "ar": "الإصلاحات", "items": [
+   {"en": ["Gyroscope.", "Fixed, for sure this time."], "ar": ["الجيروسكوب.", "أُصلح، وهذه المرة بالتأكيد."]},
+   {"en": ["Discord alerts.", "The \"in town\" notification works again."], "ar": ["تنبيهات Discord.", "إشعار \"in town\" يعمل من جديد."]},
+   {"en": ["Updates.", "The game can now ask you to update."], "ar": ["التحديثات.", "يمكن للعبة الآن أن تطلب منك التحديث."]}]}]},
+ {"v": "1.3.2", "date": "2026-02-11", "title": {"en": "Aiming fixes", "ar": "إصلاحات التصويب"}, "topics": [
+  {"en": "Fixed", "ar": "الإصلاحات", "items": [
+   {"en": ["Aiming.", "Fixes for the gyroscope and the crosshair."], "ar": ["التصويب.", "إصلاحات للجيروسكوب وعلامة التصويب."]}]}]},
+ {"v": "1.3.1", "date": "2026-02-11", "title": {"en": "Dynamite, heals and duel recap", "ar": "ديناميت وعلاج وملخص المبارزة"}, "topics": [
+  {"en": "New", "ar": "الجديد", "items": [
+   {"en": ["Items.", "Dynamite and heals can be used in duels. Choose yours before the fight."], "ar": ["الأدوات.", "يمكن استخدام الديناميت والعلاج في المبارزات. اختر أداتك قبل القتال."]},
+   {"en": ["Before and after.", "See your opponent before the duel, and your stats when it ends."], "ar": ["قبل وبعد.", "شاهد خصمك قبل المبارزة، وإحصائياتك عند نهايتها."]},
+   {"en": ["Animations.", "For a new level, and for the final fall."], "ar": ["حركات جديدة.", "عند بلوغ مستوى جديد، وعند السقوط الأخير."]},
+   {"en": ["Lobby.", "Each player's reward and rank are shown."], "ar": ["الردهة.", "تظهر نقاط مكافأة كل لاعب ورتبته."]}]},
+  {"en": "Improved", "ar": "التحسينات", "items": [
+   {"en": ["Aiming.", "The game reads your phone's position just before the duel starts."], "ar": ["التصويب.", "تقرأ اللعبة وضعية هاتفك قبل بدء المبارزة مباشرة."]},
+   {"en": ["Sounds.", "New shots, groans and reloads."], "ar": ["الأصوات.", "أصوات جديدة للطلقات والأنين والتلقيم."]},
+   {"en": ["Bots and movement.", "Bots are slightly harder, and a bug with player speed is fixed."], "ar": ["الخصوم الآليون والحركة.", "أصبحوا أصعب قليلًا، وأُصلحت سرعة اللاعبين."]}]}]},
+ {"v": "1.2.2", "date": "2026-02-07", "title": {"en": "Invert each axis", "ar": "عكس كل محور"}, "topics": [
+  {"en": "Aiming", "ar": "التصويب", "items": [
+   {"en": ["Your choice.", "Invert X or Y separately. It now works against bots too."], "ar": ["الخيار لك.", "اعكس X أو Y كلًا على حدة. يعمل ذلك الآن ضد الخصوم الآليين أيضًا."]}]}]},
+ {"v": "1.2.1", "date": "2026-02-07", "title": {"en": "New skins and Billy the Kid", "ar": "أزياء جديدة وBilly the Kid"}, "topics": [
+  {"en": "New", "ar": "الجديد", "items": [
+   {"en": ["Skins.", "New characters to unlock as you level up."], "ar": ["الأزياء.", "شخصيات جديدة تفتحها مع ارتفاع مستواك."]},
+   {"en": ["Billy the Kid.", "Nobody in town? After 20 seconds, this bot takes the duel. He gets better as your score rises."], "ar": ["Billy the Kid.", "لا أحد في البلدة؟ بعد 20 ثانية يتقدم هذا الخصم الآلي للمبارزة. يصبح أقوى كلما ارتفعت نقاطك."]},
+   {"en": ["Reload like a gunslinger.", "Lower your phone to reload, at any time after the first shot."], "ar": ["لقّم مثل المسلحين.", "أنزل هاتفك للتلقيم، في أي وقت بعد الطلقة الأولى."]}]},
+  {"en": "Improved", "ar": "التحسينات", "items": [
+   {"en": ["Duels.", "Fixes for sounds, ranking and opponents out of range."], "ar": ["المبارزات.", "إصلاحات للأصوات والتصنيف والخصوم خارج مدى التصويب."]},
+   {"en": ["Aiming.", "The horizontal axis is inverted."], "ar": ["التصويب.", "عُكس المحور الأفقي."]}]}]},
+ {"v": "V0", "date": "2025-12-30", "title": {"en": "The saloon is open", "ar": "الصالون مفتوح"}, "lede": {"en": "The very first playable version of High Noon, straight from a web browser. The first duel starts here.", "ar": "أول نسخة قابلة للعب من High Noon، مباشرة من متصفح الويب. من هنا بدأت المبارزة الأولى."}}
+]}
+]
+}

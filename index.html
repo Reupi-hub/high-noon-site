@@ -24,11 +24,21 @@
 <link rel="preload" href="assets/fonts/special-elite-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script src="assets/lang.js?v=20261209a"></script>
 <link rel="stylesheet" href="assets/landing.css?v=20261209a">
+<link rel="stylesheet" href="assets/nav.css?v=20261223a">
 </head>
 <body>
 <div class="grain"></div>
 
 <div class="hero-wrap"><header class="hero" id="top">
+<nav class="nav" aria-label="Main menu">
+<div class="nav-in">
+<button type="button" class="nav-btn" id="navBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Menu"><i></i></button>
+<div class="nav-links" id="navLinks">
+<ul><li><a href="#duel" data-nav="duel">The duel</a></li><li><a href="#arsenal" data-nav="arsenal">Arsenal</a></li><li><a href="#ranked" data-nav="ranked">Ranked</a></li></ul>
+<ul><li><a href="/patch-notes/" data-nav="patch">Patch notes</a></li><li><a href="/support/" data-nav="support">Support</a></li></ul>
+</div>
+</div>
+</nav>
 <div class="hero-content">
 <button type="button" class="lang" id="lang" lang="ar" aria-label="العربية">عربي</button>
 <div class="hero-top">
@@ -246,7 +256,7 @@
 <footer class="foot">
 <div class="wrap">
 <div class="foot-mark" lang="en">★ High Noon Reborn ★</div>
-<nav class="foot-links"><a href="https://discord.gg/k8mKZS4XHM" target="_blank" rel="noopener noreferrer">Discord</a><a href="/support/" lang="en">Support</a></nav>
+<nav class="foot-links"><a href="https://discord.gg/k8mKZS4XHM" target="_blank" rel="noopener noreferrer">Discord</a><a href="/patch-notes/" data-nav="patch">Patch notes</a><a href="/support/" lang="en">Support</a></nav>
 <nav class="foot-legal"><a href="/privacy/" data-i18n="privacy">Privacy policy</a><a href="/terms/" lang="en">Terms of use</a><a href="/delete-account/" lang="en">Delete account</a><a href="/terms/#legal-notice" data-i18n="legal">Legal notice</a><a href="mailto:contact@high-noon.co">contact@high-noon.co</a><a href="#" data-consent-open hidden data-i18n="cookies">Cookie settings</a></nav>
 <p class="copy" data-i18n="copy">© 2026 LEMON TREE. App Store and Google Play are trademarks of their respective owners.</p>
 </div>
@@ -256,5 +266,6 @@
 
 <script src="assets/consent.js?v=20261126a" data-pixel="1439385060968025"></script>
 <script src="assets/landing.js?v=20261212a"></script>
+<script src="assets/nav.js?v=20261223a"></script>
 </body>
 </html>
