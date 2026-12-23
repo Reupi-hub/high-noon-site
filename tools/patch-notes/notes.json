@@ -5,32 +5,43 @@
  "lede": {"en": "Fairer duels, a stronger Schofield, and a sheriff who finally teaches you how to draw.", "ar": "مبارزات أكثر عدلًا، ومسدس سكوفيلد أقوى، وشريف يعلّمك أخيرًا كيف تسحب سلاحك."},
  "topics": [
  {"en": "Duels", "ar": "المبارزات", "items": [
-  {"en": ["Schofield buffed.", "All three versions shoot faster and hit harder."], "ar": ["سكوفيلد أقوى.", "النسخ الثلاث تطلق أسرع وتصيب بقوة أكبر."]},
+  {"en": ["Schofield buffed.", "All three versions shoot faster and hit harder: +1 damage to the body, +2 to the head."], "ar": ["سكوفيلد أقوى.", "النسخ الثلاث تطلق أسرع وتصيب بقوة أكبر: ‎+1 ضرر في الجسم و‎+2 في الرأس."]},
   {"en": ["Closer opponents.", "Find Duel no longer matches players more than 500 Reward Points apart. Friend challenges have no limit."], "ar": ["خصوم أقرب إلى مستواك.", "البحث عن مبارزة لا يجمع بعد الآن بين لاعبين يفصل بينهم أكثر من 500 نقطة مكافأة. تحديات الأصدقاء بلا حد."]},
   {"en": ["A bell you can trust.", "The start signal no longer comes late, and the bell rings the moment you can fire."], "ar": ["جرس في وقته.", "إشارة البدء لم تعد تتأخر، والجرس يدق لحظة يصبح بإمكانك الإطلاق."]},
   {"en": ["Lasso reworked.", "A roped opponent now hangs still. If you are the one hanging, aiming up and down now matches what you see on screen."], "ar": ["تحسين اللاسو.", "الخصم المربوط يبقى معلقًا دون حركة. وإذا كنت أنت المعلّق، فالتصويب إلى الأعلى والأسفل يطابق الآن ما تراه على الشاشة."]},
   {"en": ["Fairer bots.", "They are easier from 600 to 1,200 points, and their Shotgun hits less hard."], "ar": ["خصوم آليون أكثر عدلًا.", "أصبحوا أقل صعوبة بين 600 و1,200 نقطة، وبندقيتهم أضعف."]},
   {"en": ["Update to play together.", "Players on 1.0.3 only duel other players on 1.0.3."], "ar": ["حدّث اللعبة لتلعبوا معًا.", "لاعبو النسخة 1.0.3 لا يبارزون إلا لاعبي النسخة نفسها."]},
-  {"en": ["No more accidental escape.", "RUN now asks you to confirm."], "ar": ["لا هروب بالخطأ.", "زر الهروب يطلب التأكيد الآن."]}]},
+  {"en": ["No more accidental escape.", "RUN now asks you to confirm."], "ar": ["لا هروب بالخطأ.", "زر الهروب يطلب التأكيد الآن."]},
+  {"en": ["Boss or duel, not both.", "Opening the boss now stops your duel search, so your opponent is not left waiting alone."], "ar": ["إما الزعيم أو المبارزة.", "فتح مواجهة الزعيم يوقف الآن بحثك عن مبارزة، فلا يبقى خصمك ينتظر وحده."]},
+  {"en": ["Cleaner reload.", "The help text on the reload screen now shows only in the tutorial."], "ar": ["تلقيم أوضح.", "نص المساعدة على شاشة التلقيم يظهر الآن في الشرح فقط."]}]},
  {"en": "Aiming", "ar": "التصويب", "items": [
   {"en": ["Steadier aim.", "The same feel on every phone. Your shots are judged on what you see on screen."], "ar": ["تصويب أكثر ثباتًا.", "الإحساس نفسه على كل الهواتف. تُحتسب طلقاتك حسب ما تراه على الشاشة."]},
   {"en": ["Clearer crosshair.", "Easier to see on the sky, the walls and your opponent."], "ar": ["علامة تصويب أوضح.", "تراها بسهولة على خلفية السماء والجدران وعلى خصمك."]},
   {"en": ["Truer hit zones.", "They follow the outlaws' outline more closely."], "ar": ["مناطق إصابة أدق.", "تتبع شكل الخصم بدقة أكبر."]},
-  {"en": ["Sensor check.", "A message tells you when the motion sensor stops responding."], "ar": ["فحص المستشعر.", "تظهر رسالة عندما يتوقف مستشعر الحركة عن الاستجابة."]}]},
+  {"en": ["Sensor check.", "A message tells you when the motion sensor stops responding."], "ar": ["فحص المستشعر.", "تظهر رسالة عندما يتوقف مستشعر الحركة عن الاستجابة."]},
+  {"en": ["No gyroscope?", "A clear message tells you at your first game each time you open the app."], "ar": ["هاتف بلا جيروسكوب؟", "تخبرك رسالة واضحة بذلك عند أول مبارزة أو تدريب بعد كل تشغيل للعبة."]}]},
  {"en": "Training", "ar": "التدريب", "items": [
-  {"en": ["Brand new tutorial.", "The sheriff teaches you every move in the Training Camp, then walks you through a full duel. Replay it any time from Settings."], "ar": ["شرح جديد كليًا.", "يعلّمك الشريف كل حركة في معسكر التدريب، ثم يرافقك في مبارزة كاملة. يمكنك إعادته متى شئت من الإعدادات."]},
+  {"en": ["Brand new tutorial.", "The sheriff teaches you every move in the Training Camp, then walks you through a full duel. Its duels cost no energy and do not change your Reward Points. Replay it any time from Settings."], "ar": ["شرح جديد كليًا.", "يعلّمك الشريف كل حركة في معسكر التدريب، ثم يرافقك في مبارزة كاملة. مبارزات الشرح لا تستهلك الطاقة ولا تغيّر نقاط المكافأة. يمكنك إعادته متى شئت من الإعدادات."]},
   {"en": ["Reverse your aim.", "New buttons in the Training Camp: left / right and up / down."], "ar": ["اعكس اتجاه التصويب.", "زرّان جديدان في معسكر التدريب: لليسار واليمين، وللأعلى والأسفل."]},
   {"en": ["Holster warning.", "A clear message stays on screen until your phone is in place, and the sheriff explains any health lost at the bell."], "ar": ["تنبيه الجراب.", "رسالة واضحة تبقى على الشاشة حتى يصبح هاتفك في مكانه، ويشرح لك الشريف سبب أي صحة خسرتها عند الجرس."]}]},
  {"en": "Bosses", "ar": "الزعماء", "items": [
   {"en": ["Softer Shotgun.", "The boss's Shotgun hits deal less damage."], "ar": ["بندقية أخف.", "إصابات بندقية الزعيم تسبب ضررًا أقل."]},
-  {"en": ["Clear results.", "If a win pays nothing, the result now tells you why."], "ar": ["نتيجة واضحة.", "إذا لم يمنحك الفوز جائزة، تشرح النتيجة السبب."]}]},
+  {"en": ["Clear results.", "If a win pays nothing, the result now tells you why."], "ar": ["نتيجة واضحة.", "إذا لم يمنحك الفوز جائزة، تشرح النتيجة السبب."]},
+  {"en": ["Mad Santa slows down.", "He now fires about 20% fewer shots. Still 250 HP."], "ar": ["الزعيم Mad Santa أبطأ.", "يطلق الآن رصاصات أقل بنحو 20%. ما زال بـ 250 نقطة صحة."]}]},
  {"en": "In town", "ar": "في البلدة", "items": [
-  {"en": ["Honest signs.", "Fighting and Busy now match what players are really doing, and busy players can't be challenged."], "ar": ["لافتات صادقة.", "حالتا «يقاتل» و«مشغول» تطابقان ما يفعله اللاعب فعلًا، ولا يمكن تحدي لاعب مشغول."]},
-  {"en": ["Lighter menu.", "Weapon skins now live in the Weapons screen."], "ar": ["قائمة أخف.", "أزياء الأسلحة أصبحت داخل شاشة الأسلحة."]},
+  {"en": ["Honest signs.", "Fighting and Busy now match what players are really doing, and busy players can't be challenged."], "ar": ["لافتات صادقة.", "لافتتا «Fighting» (يقاتل) و«Busy» (مشغول) تطابقان ما يفعله اللاعب فعلًا، ولا يمكن تحدي لاعب مشغول."]},
+  {"en": ["Duel history.", "It now records the weapon you really used, even if you changed it just before the duel."], "ar": ["سجل المبارزات.", "يسجّل الآن السلاح الذي استخدمته فعلًا، حتى لو غيّرته قبل المبارزة مباشرة."]},
   {"en": ["Headhunter bounty.", "Only finishing headshots count."], "ar": ["مكافأة صياد الرؤوس.", "لا تُحتسب إلا الطلقات القاتلة في الرأس."]},
   {"en": ["Wampum purchases.", "No more false error after a purchase that worked."], "ar": ["شراء الوامبوم.", "لا رسالة خطأ كاذبة بعد شراء ناجح."]},
   {"en": ["Fewer reminders.", "Three at most while you are away, never at night."], "ar": ["تذكيرات أقل.", "ثلاثة كحد أقصى أثناء غيابك، ولا شيء في الليل."]},
-  {"en": ["Faster start.", "Tap the intro to skip it."], "ar": ["بداية أسرع.", "المس المقدمة لتخطيها."]}]}
+  {"en": ["Faster start.", "Tap the intro to skip it."], "ar": ["بداية أسرع.", "المس المقدمة لتخطيها."]}]},
+ {"en": "Style", "ar": "المظهر", "items": [
+  {"en": ["Accessories are back.", "The Cigarette (120 Wampum), the Cigar (160) and the Pipe (200) are in Skins, under Accessories."], "ar": ["عودة الإكسسوارات.", "السيجارة (120 وامبوم) والسيجار (160) والغليون (200) في شاشة الأزياء، قسم «إكسسوارات»."]},
+  {"en": ["Weapon skins have moved.", "They are now in the Weapons screen, under Skins."], "ar": ["أزياء الأسلحة انتقلت.", "أصبحت في شاشة الأسلحة، قسم «المظاهر»."]},
+  {"en": ["Frontier Pass skins.", "A pass skin you do not own now has a button that takes you to the pass."], "ar": ["أزياء Frontier Pass.", "إذا كنت لا تملك أحد أزياء Frontier Pass، فستجد فيه الآن زرًا ينقلك إلى Frontier Pass."]}]},
+ {"en": "Frontier Pass", "ar": "Frontier Pass", "items": [
+  {"en": ["Season 1 lasts longer.", "It now ends on February 6, 2027. That is 17 extra days. The ranked reset moves to the same date."], "ar": ["الموسم الأول أطول.", "أصبح ينتهي في 6 فبراير 2027، أي 17 يومًا إضافيًا. ويُعاد ضبط التصنيف في الموعد نفسه."]},
+  {"en": ["50% more pass XP.", "Until the end of the season, on the daily gift, duels, first wins, daily quests and weekly contracts."], "ar": ["زيادة 50% في XP التذكرة.", "حتى نهاية الموسم، في هدية اليوم والمبارزات والانتصارات الأولى والمهام اليومية والعقود الأسبوعية."]}]}
  ]},
 {"v": "1.0.1", "date": "2026-12-15",
  "title": {"en": "Redrawn outfits, crash fixed", "ar": "أزياء بمظهر جديد وإصلاح العطل"},
