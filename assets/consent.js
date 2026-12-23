@@ -9,7 +9,8 @@ const optedOut = () => { const c = read(); return !!c && c.ads === false; };
 
 let on = false;
 const load = () => {
-if (on || !PIXEL) return; on = true;
+if (on || !PIXEL || /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) return;   // local tests are not visits
+on = true;
 const n = window.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
 if (!window._fbq) window._fbq = n;
 n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];

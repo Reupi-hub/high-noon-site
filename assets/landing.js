@@ -4,16 +4,11 @@ const px = (...a) => window.hnTrack && window.hnTrack(...a);   // Meta Pixel eve
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 
-// i18n — <html lang dir> is set by lang.js before first paint; here we swap the strings (HTML stays English = fallback).
+// i18n — <html lang dir> is set by lang.js before first paint; here we swap the strings (HTML stays English = fallback). The hero's own strings are in hero.js.
 // Brand, store names, town signs and gun names stay in Latin. Arabic copy reviewed by: (pending native review).
 const LANG = document.documentElement.lang === 'ar' ? 'ar' : 'en';
 const AR = {
-ribbon: '12 ديسمبر', hero_tag: '★ اسحب أسرع · عِش أطول ★', soon_on: 'يصدر 12 ديسمبر على',
-hero_note: 'ستصلك برقية لحظة الإطلاق.<b>↓</b>', note_when: 'يصدر {when} بتوقيتك.<b>↓</b>',
-cd_label: 'الإطلاق: 12 ديسمبر 2026، الساعة 3 مساءً بتوقيت باريس', cd_k: 'الإطلاق بعد', cd_d: 'أيام', cd_h: 'ساعات', cd_m: 'دقائق', cd_s: 'ثوانٍ',
-beta_tag: 'الإطلاق', beta_k: 'إطلاق اللعبة', beta_h: 'High Noon ينطلق في 12 ديسمبر.', beta_status: 'مفتوح للجميع',
-beta_p: 'انتهت البيتا. شكراً لأول المختبرين الذين تبارزوا منذ 31 أكتوبر. في 12 ديسمبر، يُفتح High Noon للجميع على iPhone و Android، مجاناً.',
-beta_cta: 'انضم إلى قائمة الإطلاق ←', beta_discord: 'انضم إلى المجتمع', beta_note: 'مجاناً على iOS و Android · <a href="beta.html">عن البيتا</a>',
+ribbon: 'متوفر الآن', get_on: 'حمّله من', download: 'حمّل',
 duel_k: 'ما ينتظرك', duel_h: 'بارِز.<br>اكسب.<br>تسلّق.',
 beat1_h: 'بارِز العالم كلّه.', beat1_p: 'مبارزات 1 ضد 1 مع خارجين عن القانون من كل مكان. اربح الذهب والغنائم وارتقِ في التصنيف.',
 streak: 'أيام متتالية', beat2_h: 'مكافآت يومية.', beat2_p: 'تحديات جديدة كل يوم. فوّت يوماً واحداً وتخسر سلسلتك.',
@@ -26,8 +21,8 @@ ranked_k: 'التصنيف · المواسم', ranked_h: 'تسلّق السلّم
 season: 'الموسم الرابع', top_guns: 'أفضل المسلّحين', gunslinger: 'المبارز', reward: 'المكافأة', you: 'أنت',
 board_foot: 'اربح تأخذ نقاط مكافأة. اخسر تُعِد بعضها. المواسم تُصفّر اللوحة، لا أسطورتك.',
 rookie: 'مبتدئ', vagabond: 'متشرّد', outlaw: 'طريد', marshal: 'مارشال', legend: 'أسطورة',
-wanted: '★ مطلوب ★', you_h: 'أنت.', poster_p: '12 ديسمبر، 3 مساءً بتوقيت باريس. كن في الشارع. برقية واحدة. بلا إزعاج.',
-notify_me: 'أبلغني', email_aria: 'البريد الإلكتروني', fine: '12 ديسمبر · App Store و Google Play',
+wanted: '★ مطلوب ★', you_h: 'أنت.', poster_p: 'High Noon متوفر الآن. تريد الأخبار؟ مواسم وسكنات وأحداث جديدة. بلا إزعاج.',
+keep_posted: 'أبقني على اطلاع', email_aria: 'البريد الإلكتروني', fine: 'مجاناً على App Store و Google Play',
 done: 'وصلت البرقية.<br>نراك في الشارع.', done_confirm: 'أُرسلت البرقية.<br>أكّدها من بريدك.',
 err_generic: 'حدث خطأ ما. حاول مجدداً.', err_network: 'تعذّر الوصول إلى التلغراف. حاول مجدداً.',
 discord: 'أو انضم إلى الفرقة على Discord ←',
@@ -37,15 +32,7 @@ hold: 'انتظر…', wait_bell: 'انتظر الجرس', draw_now: 'اسحب!'
 round_n: 'الجولة {n} — اضغط للسحب مجدداً', no_draws: 'لا سحبات بعد. استعد.',
 r_legend: 'أسطورة', r_gunslinger: 'مبارز', r_deputy: 'نائب الشريف', r_greenhorn: 'مبتدئ', r_tumbleweed: 'سلحفاة',
 privacy: 'سياسة الخصوصية', cookies: 'إعدادات ملفات الارتباط', legal: 'الإشعار القانوني',
-copy: '<span dir="ltr">© 2026 LEMON TREE.</span> علامتا App Store و Google Play التجاريتان مملوكتان لأصحابهما.',
-launching: 'يصدر 12 ديسمبر',
-// launch day (the countdown reached zero)
-ribbon_live: 'متوفر الآن', get_on: 'حمّله من', today_on: 'يصدر اليوم على', note_live: 'إنها الظهيرة. اسحب.', note_rolling: 'إنها الظهيرة. التطبيقات في طريقها إلى المتاجر.', note_ios: 'متوفر الآن على App Store. Google Play في الطريق.', note_android: 'متوفر الآن على Google Play. App Store في الطريق.',
-poster_live: 'High Noon متوفر الآن. نراك في الشارع.', poster_rolling: 'التطبيقات في طريقها إلى المتاجر. برقية واحدة عند وصولها.',
-fine_live: 'مجاناً على App Store و Google Play', fine_rolling: 'يصدر اليوم · App Store و Google Play', launching_live: 'متوفر الآن', download: 'حمّل', today_k: 'يصدر اليوم',
-title_live: 'High Noon — متوفر الآن على App Store و Google Play',
-// launch day: the form stays, for game news (still Mailchimp)
-poster_news: 'High Noon متوفر الآن. تريد الأخبار؟ مواسم وسكنات وأحداث جديدة. بلا إزعاج.', keep_posted: 'أبقني على اطلاع'
+copy: '<span dir="ltr">© 2026 LEMON TREE.</span> علامتا App Store و Google Play التجاريتان مملوكتان لأصحابهما.'
 };
 const tr = (k, en) => (LANG === 'ar' && AR[k] != null) ? AR[k] : en;
 if (LANG === 'ar') {
@@ -55,9 +42,8 @@ $$('[data-i18n-aria]').forEach(el => { const s = AR[el.dataset.i18nAria]; if (s)
 // EN / AR button: shows the other language, remembers the choice, reloads on the explicit ?lang= URL
 const langBtn = $('#lang');
 if (langBtn) {
-const next = LANG === 'ar' ? 'en' : 'ar';
-langBtn.textContent = next === 'ar' ? 'عربي' : 'EN';
-langBtn.lang = next; langBtn.setAttribute('aria-label', next === 'ar' ? 'العربية' : 'English');
+const next = LANG === 'ar' ? 'en' : 'ar';   // hero.js already set the label; repeated here in case it did not load
+langBtn.textContent = next === 'ar' ? 'عربي' : 'EN'; langBtn.lang = next;
 langBtn.addEventListener('click', () => { try { localStorage.setItem('hn_lang', next); } catch {} const q = new URLSearchParams(location.search); q.set('lang', next); location.href = location.pathname + '?' + q.toString(); });
 }
 
@@ -81,62 +67,12 @@ requestAnimationFrame(step);
 const cio = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; cio.unobserve(e.target); const el = e.target; setTimeout(() => countTo(el, +el.dataset.count, 1300, v => (el.dataset.prefix || '') + Math.round(v)), 500); }), { threshold: .6 });
 $$('[data-count]:not(.elo)').forEach(el => cio.observe(el));
 
-// hero sunset: scroll progress drives the sun (noon -> behind the town) and the sky colour
-const wrap = $('.hero-wrap'), hero = $('.hero'), posse = $('.posse'), sun = $('.sun'), mark = $('.wordmark');
-if (wrap && hero && posse && sun) {
-let range = 1, ticking = false, baseW = 0, baseH = 0;
-// Viewport is measured once per orientation (never on the resize events fired when the mobile
-// address bar collapses during scroll), so the hero layout and the sun's course stay frozen.
-const measure = () => {
-baseW = innerWidth; baseH = document.documentElement.clientHeight;
-hero.style.setProperty('--svh', baseH + 'px');   // freeze the viewport height: in-app browsers resize the viewport while scrolling
-};
-const fitContent = () => {
-hero.classList.toggle('compact', baseH < 720);
-hero.classList.toggle('tiny', baseH < 600);
-// the stores must clear the sticky bar: if the hero content still overflows the screen, step down a size (offsetHeight ignores the entrance transforms)
-posse.style.minHeight = '';
-const over = () => hero.offsetHeight - baseH;
-const trim = floor => { const o = over(); if (o > 0.5) posse.style.minHeight = Math.max(floor, posse.offsetHeight - o) + 'px'; };   // less scenery height, never under the floor
-if (over() > 0.5) hero.classList.add('compact');
-trim(130);
-if (over() > 0.5) hero.classList.add('tiny');
-trim(90);
-};
-const layout = () => {
-const extra = Math.round(baseH * .55);               // scroll distance over which the sunset plays
-wrap.style.height = (hero.offsetHeight + extra) + 'px';
-range = extra;
-// noon: sun centred on the wordmark at the very top; sunset: sunk behind the town, just above the ground line
-const pr = posse.getBoundingClientRect(), wr = (mark || hero).getBoundingClientRect();
-const startCenter = Math.round(wr.top - pr.top + wr.height / 2);
-const endCenter = Math.round(posse.offsetHeight * .86);
-hero.style.setProperty('--sun-start', (startCenter - sun.offsetHeight / 2) + 'px');
-hero.style.setProperty('--sun-travel', (endCenter - startCenter) + 'px');
-update();
-};
-const update = () => {
-ticking = false;
-const p = clamp(scrollY / range, 0, 1);
-hero.style.setProperty('--p', p.toFixed(4));
-};
-const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
-const refit = () => { measure(); fitContent(); layout(); };
-const refitContent = () => { fitContent(); layout(); };   // fonts in, launch switch: same viewport, new content height
-addEventListener('scroll', onScroll, { passive: true });
-addEventListener('resize', () => { if (innerWidth !== baseW) refit(); });
-addEventListener('orientationchange', () => setTimeout(refit, 350));
-measure(); fitContent();
-if ('ResizeObserver' in window) new ResizeObserver(layout).observe(hero); else layout();
-addEventListener('load', () => { refitContent(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(refitContent); });   // the western fonts change the title height
-if (document.fonts && document.fonts.addEventListener) document.fonts.addEventListener('loadingdone', refitContent);
-document.addEventListener('hn:live', refitContent);   // the countdown disappears at launch
-}
-
 // weapon finish tabs
 const finishBtns = $$('.finish button'), guns = $$('.gun'), realGuns = guns.filter(g => g.dataset.gun);
 const fin = { '': tr('steel', 'Steel'), '-silver': tr('silver', 'Silver'), '-gold': tr('gold', 'Gold') };
-Object.keys(fin).forEach(f => realGuns.forEach(g => { const i = new Image(); i.src = `assets/weapons/${g.dataset.gun}${f}.webp`; }));
+// the other finishes are fetched only when the visitor gets near the arsenal, not with the first screen
+const arsenal = $('#arsenal');
+if (arsenal) new IntersectionObserver(([e], o) => { if (!e.isIntersecting) return; o.disconnect(); Object.keys(fin).forEach(f => realGuns.forEach(g => { const i = new Image(); i.src = `assets/weapons/${g.dataset.gun}${f}.webp`; })); }, { rootMargin: '600px 0px' }).observe(arsenal);
 finishBtns.forEach(b => b.addEventListener('click', () => {
 finishBtns.forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-selected', x === b); });
 const f = b.dataset.finish;
@@ -195,7 +131,7 @@ setTimeout(() => {
 rows.forEach(r => { const k = +r.dataset.rank; if (r === you) r.dataset.rank = 2; else if (k >= 2 && k < 5) r.dataset.rank = k + 1; });
 setRanks();
 const elo = $('.elo', you); elo.dataset.from = you.dataset.elo; countTo(elo, +you.dataset.elo + 24, 900, fmt);
-$('.badge', you).src = 'assets/star-diamond.png'; you.classList.add('up');   // 1,978 + 24 = 2,002 -> Legend (>= 2,000)
+$('.badge', you).src = 'assets/star-diamond.webp'; you.classList.add('up');   // 1,978 + 24 = 2,002 -> Legend (>= 2,000)
 setTimeout(() => $$('.tier').forEach(t => t.classList.toggle('here', t.dataset.tier === 'legend')), 700);
 }, 2300);
 }, { threshold: .5 }).observe(board);
@@ -235,81 +171,11 @@ else fail((r && r.msg) || tr('err_generic', 'Something went wrong. Try again.'))
 });
 }
 
-// launch countdown -> at zero the page switches itself to "out now" (no redeploy needed)
-const LAUNCH = Date.parse('2026-12-12T14:00:00Z');   // Saturday December 12, 2026, 15:00 Paris time (CET = UTC+1)
-const STORE_URL = { ios: 'https://apps.apple.com/app/id6811609069', android: 'https://play.google.com/store/apps/details?id=com.highnoon.reborn' };   // empty = link not known yet: that button keeps pointing at the launch list
-// testing only, on a local server: ?now=2026-12-12T14:00:00Z previews the page at that moment (display only, nothing is stored or sent)
-const nowQ = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? new URLSearchParams(location.search).get('now') : null;
-let skew = nowQ && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?Z$/.test(nowQ) && Number.isFinite(Date.parse(nowQ)) ? Date.parse(nowQ) - Date.now() : 0;
-const now = () => Date.now() + skew;
-// a visitor's clock can be wrong: align on the server's Date header (same origin, allowed by connect-src 'self') when it is off by more than 30 s
-let clockChecked = !!nowQ || !window.fetch;
-const clockDone = () => { if (!clockChecked) { clockChecked = true; restart(); } };
-if (!clockChecked) {
-fetch(location.pathname, { method: 'HEAD', cache: 'no-store' }).then(r => { const d = Date.parse(r.headers.get('Date')); if (Number.isFinite(d) && Math.abs(d - Date.now()) > 30000) skew = d - Date.now(); }).catch(() => {}).then(clockDone);
-setTimeout(clockDone, 3000);   // never wait more than 3 s for the server
-}
-const pad = n => String(n).padStart(2, '0');
-const parts = ms => { const t = Math.max(0, Math.ceil(ms / 1000)); return { d: Math.floor(t / 86400), h: Math.floor(t % 86400 / 3600), m: Math.floor(t % 3600 / 60), s: t % 60 }; };
-const shortLeft = p => LANG === 'ar'
-? (p.d ? `${p.d} يوم و${p.h} ساعة` : `${p.h} ساعة و${p.m} دقيقة`)
-: (p.d ? `${p.d}d ${pad(p.h)}h ${pad(p.m)}m` : `${pad(p.h)}h ${pad(p.m)}m ${pad(p.s)}s`);
-// the launch moment in the visitor's own time zone, under the store buttons
-const noteEl = $('#heroNote');
-try {
-const when = new Intl.DateTimeFormat(LANG === 'ar' ? 'ar-u-nu-latn' : 'en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }).format(LAUNCH);
-if (noteEl && Date.now() < LAUNCH) noteEl.innerHTML = tr('note_when', 'Out {when}, your time.<b>↓</b>').replace('{when}', when.replace(/[<>&]/g, ''));
-} catch {}
-const setT = (el, k, en) => { if (!el) return; const s = tr(k, en); /<[a-z]/i.test(s) ? el.innerHTML = s : el.textContent = s; };
-const ext = (a, url) => { a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; };
-const cd = $('#countdown'), cdNums = cd ? $$('[data-u]', cd) : [], stickyS = $('#stickyS');
-if (stickyS) stickyS.lang = LANG;
-const goLive = () => {
-const both = !!(STORE_URL.ios && STORE_URL.android);
-document.body.classList.add('live');
-document.title = tr('title_live', 'High Noon — Out now on App Store & Google Play');
-setT($('#ribbon'), 'ribbon_live', 'Out now');
-if (cd) cd.hidden = true;
-$$('.store').forEach(a => { const url = STORE_URL[a.dataset.store]; setT($('.store-k', a), url ? 'get_on' : 'today_on', url ? 'Get it on' : 'Out today on'); if (url) ext(a, url); });
-const noteK = both ? ['note_live', "It's high noon. Draw."] : STORE_URL.ios ? ['note_ios', 'Out now on the App Store. Google Play is on its way.'] : STORE_URL.android ? ['note_android', 'Out now on Google Play. The App Store is on its way.'] : ['note_rolling', "It's high noon. The apps are rolling out."];
-setT(noteEl, noteK[0], noteK[1]);
-const beta = $('#beta'); if (beta) beta.hidden = true;
-setT($('#posterP'), both ? 'poster_news' : 'poster_rolling', both ? 'High Noon is out. Want the news? New seasons, skins and events. No spam.' : 'The apps are rolling out to the stores. One telegram when they land.');
-const fineEl = $('.notify .fine'), doneEl = $('.notify .done');
-if (both) {
-const signed = doneEl && !doneEl.hidden;   // signed up before 15:00: keep the thank-you, no second form
-if (form) { form.hidden = signed; setT($('button', form), 'keep_posted', 'Keep me posted'); }
-setT(fineEl, 'fine_live', 'Free on App Store & Google Play'); if (fineEl) fineEl.hidden = false;
-const heroStores = $('.hero .stores'), poster = $('.notify .poster');
-if (heroStores && poster && !$('.stores', poster)) { const c = heroStores.cloneNode(true); c.classList.add('poster-stores'); poster.insertBefore(c, fineEl || null); }
-}
-else if (fineEl && !fineEl.hidden) setT(fineEl, 'fine_rolling', 'Out today · App Store & Google Play');
-const btn = $('#stickyBtn');
-const ua = navigator.userAgent, isIOS = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1), isAndroid = /Android/.test(ua);
-const mine = isIOS ? STORE_URL.ios : isAndroid ? STORE_URL.android : '';
-if (mine || (both && !isIOS && !isAndroid)) {   // a link for this visitor (or a desktop visitor once both stores are live): "Out now · Download"
-setT($('#stickyK'), 'launching_live', 'Out now');
-if (stickyS) { stickyS.lang = 'en'; stickyS.textContent = both ? 'iOS · Android' : isIOS ? 'App Store' : 'Google Play'; }
-if (btn) { if (mine) ext(btn, mine); else btn.href = '#top'; setT(btn, 'download', 'Download'); }
-} else {   // this visitor's store is not live yet: keep the launch list
-setT($('#stickyK'), 'today_k', 'Out today');
-if (stickyS) { stickyS.lang = 'en'; stickyS.textContent = 'App Store · Google Play'; }
-}
-};
-let timer = 0, isLive = false;
-const tick = () => {
-clearTimeout(timer);
-if (isLive) return;
-const left = LAUNCH - now();
-if (left <= 0) { if (!clockChecked) return; isLive = true; goLive(); document.dispatchEvent(new Event('hn:live')); return; }   // a fast visitor clock must not open the doors early
-const p = parts(left);
-cdNums.forEach(b => { const v = pad(p[b.dataset.u]); if (b.textContent === v) return; b.textContent = v; const u = b.parentNode; u.classList.remove('flip'); void u.offsetWidth; u.classList.add('flip'); });   // restart the flip animation
-if (stickyS) stickyS.textContent = shortLeft(p);
-timer = setTimeout(tick, (left % 1000) + 20);
-};
-const restart = () => tick();
-document.addEventListener('visibilitychange', () => { if (!document.hidden) tick(); });   // background tabs throttle timers: resync on return
-tick();
+// sticky button: straight to this visitor's store; on a computer it leads back to the two store buttons
+const stickyBtn = $('#stickyBtn'), ua = navigator.userAgent;
+const isIOS = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+const mine = $(`.hero .store[data-store="${isIOS ? 'ios' : /Android/.test(ua) ? 'android' : ''}"]`);
+if (stickyBtn && mine) { stickyBtn.href = mine.href; stickyBtn.target = '_blank'; stickyBtn.rel = 'noopener noreferrer'; }
 
 // draw game
 const arena = $('#arena');
@@ -344,7 +210,6 @@ render();
 // outbound / intent clicks
 $$('a[href*="discord.gg"]').forEach(a => a.addEventListener('click', () => px('DiscordClick', {}, true)));
 document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('.store'); if (a) px('StoreButtonClick', { store: $('.store-n', a).textContent }, true); });
-const llc = $('#launchListCta'); if (llc) llc.addEventListener('click', () => px('LaunchListClick', {}, true));
 
 // sticky CTA — visible from the top, hidden only over the notify form & the draw game
 const sticky = $('#sticky'), notify = $('#notify'), draw = $('#draw');

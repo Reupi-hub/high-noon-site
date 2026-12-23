@@ -20,11 +20,19 @@
 <meta property="og:url" content="https://high-noon.co/">
 <meta property="og:image" content="https://high-noon.co/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<!-- order matters: the CSP meta switches off the browser's look-ahead, so everything the first screen needs is announced here, in parallel -->
+<link rel="stylesheet" href="assets/landing.css?v=20261223c">
+<link rel="stylesheet" href="assets/nav.css?v=20261223a">
+<link rel="preload" href="assets/hero.js?v=20261223c" as="script">
 <link rel="preload" href="assets/fonts/rye-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/special-elite-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-<script src="assets/lang.js?v=20261209a"></script>
-<link rel="stylesheet" href="assets/landing.css?v=20261209a">
-<link rel="stylesheet" href="assets/nav.css?v=20261223a">
+<link rel="preload" href="assets/skins/aztec-outlaw.webp" as="image" fetchpriority="high">
+<link rel="preload" href="assets/skins/iron-dragon.webp" as="image" fetchpriority="high">
+<script src="assets/lang.js?v=20261223c"></script>
+<script src="assets/hero.js?v=20261223c"></script>
+<script defer src="assets/consent.js?v=20261223c" data-pixel="1439385060968025"></script>
+<script defer src="assets/landing.js?v=20261223c"></script>
+<script defer src="assets/nav.js?v=20261223b"></script>
 </head>
 <body>
 <div class="grain"></div>
@@ -43,7 +51,7 @@
 <button type="button" class="lang" id="lang" lang="ar" aria-label="العربية">عربي</button>
 <div class="hero-top">
 <span class="wordmark" lang="en">★ High Noon Reborn ★</span>
-<span class="ribbon" id="ribbon" data-i18n="ribbon">December 12</span>
+<span class="ribbon" id="ribbon" data-i18n="ribbon">Out now</span>
 </div>
 <h1 class="hero-title"><span class="w w1" lang="en">HIGH</span><span class="w w2" lang="en">NOON</span><span class="hero-tag" data-i18n="hero_tag">★ Draw fast · Live long ★</span></h1>
 <div class="posse">
@@ -121,50 +129,30 @@
 <div class="ground"><svg class="dunes" viewBox="0 0 400 420" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8Q60 0 120 10T240 8T400 12V420H0Z" fill="#dca24f" opacity=".45"/><path d="M0 26q70-9 140 2t130-5 130 7" stroke="#f3c777" stroke-width="1.8" fill="none" opacity=".55"/><path d="M0 44q90-11 180 4t220-7" stroke="#4a2608" stroke-width="2.2" fill="none" opacity=".4"/><path d="M0 78q110-14 210 2t190-9" stroke="#f3c777" stroke-width="1.6" fill="none" opacity=".45"/><path d="M0 104q80-8 160 3t240-5" stroke="#3a1c06" stroke-width="2.4" fill="none" opacity=".35"/><path d="M0 150q120-16 220 3t180-10" stroke="#f0bd6e" stroke-width="2" fill="none" opacity=".4"/><path d="M0 190q90-10 190 5t210-8" stroke="#3a1c06" stroke-width="2.6" fill="none" opacity=".33"/><path d="M0 245q130-18 230 2t170-12" stroke="#eab45f" stroke-width="2.2" fill="none" opacity=".35"/><path d="M0 300q100-12 200 6t200-10" stroke="#35190a" stroke-width="3" fill="none" opacity=".3"/><path d="M0 360q120-16 240 4t160-12" stroke="#e0a850" stroke-width="2.4" fill="none" opacity=".3"/><g fill="#3a2410"><ellipse cx="46" cy="32" rx="6" ry="2.2"/><ellipse cx="300" cy="48" rx="7" ry="2.6"/><ellipse cx="150" cy="96" rx="5" ry="2"/><ellipse cx="350" cy="176" rx="8" ry="2.8"/><ellipse cx="60" cy="230" rx="6" ry="2.4"/><ellipse cx="230" cy="330" rx="7" ry="2.6"/></g><g fill="#5a3416"><ellipse cx="330" cy="34" rx="4" ry="2"/><ellipse cx="336" cy="35" rx="3" ry="1.6"/><ellipse cx="96" cy="60" rx="3.5" ry="1.8"/><ellipse cx="200" cy="160" rx="4" ry="2"/><ellipse cx="120" cy="280" rx="4.5" ry="2.2"/><ellipse cx="300" cy="390" rx="4" ry="2"/></g></svg></div>
 <div class="dust"></div>
 </div>
-<div class="layer skin-l front l"><img src="assets/skins/aztec-outlaw.webp" alt="The Aztec Outlaw" width="747" height="1000" fetchpriority="high"></div>
-<div class="layer skin-l front r"><img src="assets/skins/iron-dragon.webp" alt="The Iron Dragon" width="747" height="1000" fetchpriority="high"></div>
+<div class="layer skin-l front l"><img src="assets/skins/aztec-outlaw.webp" alt="The Aztec Outlaw" width="560" height="750" fetchpriority="high"></div>
+<div class="layer skin-l front r"><img src="assets/skins/iron-dragon.webp" alt="The Iron Dragon" width="560" height="750" fetchpriority="high"></div>
 <div class="tumble" aria-hidden="true"><svg viewBox="-16 -16 32 32"><g stroke="#6B3A12" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.95"><circle cx="0" cy="0" r="13"></circle><ellipse cx="0" cy="0" rx="13" ry="9" transform="rotate(25)"></ellipse><ellipse cx="0" cy="0" rx="13" ry="9" transform="rotate(70)"></ellipse><ellipse cx="0" cy="0" rx="12" ry="7" transform="rotate(110)"></ellipse><ellipse cx="0" cy="0" rx="13" ry="5" transform="rotate(150)"></ellipse></g><g stroke="#C8894A" stroke-width="0.9" fill="none" stroke-linecap="round" opacity="0.85"><ellipse cx="0" cy="0" rx="10" ry="6" transform="rotate(15)"></ellipse><ellipse cx="0" cy="0" rx="9" ry="5" transform="rotate(60)"></ellipse><ellipse cx="0" cy="0" rx="10" ry="3" transform="rotate(95)"></ellipse><ellipse cx="0" cy="0" rx="8" ry="6" transform="rotate(135)"></ellipse></g></svg></div>
 </div>
 <div class="hero-cta">
-<div class="countdown" id="countdown" role="timer" aria-labelledby="cd-label">
-<span class="sr-only" id="cd-label" data-i18n="cd_label">Launch: December 12, 2026, at 3 PM Paris time</span>
-<p class="cd-k" aria-hidden="true" data-i18n="cd_k">Launch in</p>
-<div class="cd" aria-hidden="true"><span class="cd-u"><b data-u="d">--</b><small data-i18n="cd_d">Days</small></span><i>:</i><span class="cd-u"><b data-u="h">--</b><small data-i18n="cd_h">Hours</small></span><i>:</i><span class="cd-u"><b data-u="m">--</b><small data-i18n="cd_m">Minutes</small></span><i>:</i><span class="cd-u cd-s"><b data-u="s">--</b><small data-i18n="cd_s">Seconds</small></span></div>
-</div>
 <div class="stores">
-<a class="store" href="#notify" data-store="ios"><span class="store-k" data-i18n="soon_on">Out Dec 12 on</span><span class="store-n" lang="en">App Store</span></a>
-<a class="store" href="#notify" data-store="android"><span class="store-k" data-i18n="soon_on">Out Dec 12 on</span><span class="store-n" lang="en">Google Play</span></a>
+<a class="store" href="https://apps.apple.com/app/id6811609069" target="_blank" rel="noopener noreferrer" data-store="ios"><span class="store-k" data-i18n="get_on">Get it on</span><span class="store-n" lang="en">App Store</span></a>
+<a class="store" href="https://play.google.com/store/apps/details?id=com.highnoon.reborn" target="_blank" rel="noopener noreferrer" data-store="android"><span class="store-k" data-i18n="get_on">Get it on</span><span class="store-n" lang="en">Google Play</span></a>
 </div>
-<p class="hero-note" id="heroNote" data-i18n="hero_note">Get the telegram the minute it's out.<b>↓</b></p>
+<p class="hero-note" id="heroNote" data-i18n="hero_note">It's high noon. Draw.</p>
 </div>
 </div>
 </header></div>
+<hn-fit></hn-fit>
 
-<section class="sec beta-call" id="beta">
-<div class="wrap">
-<div class="call reveal">
-<span class="call-tag" data-i18n="beta_tag">Launch</span>
-<p class="kicker" data-i18n="beta_k">Game launch</p>
-<h2 class="h2" data-i18n="beta_h">High Noon launches December 12.</h2>
-<p class="status" data-i18n="beta_status">Open to everyone</p>
-<p class="lede" data-i18n="beta_p">The beta is over. Thanks to the first testers, who dueled from October 31. On December 12, High Noon opens to everyone on iPhone and Android, free.</p>
-<div class="call-btns">
-<a class="btn btn-wood" href="#notify" id="launchListCta" data-i18n="beta_cta">Join the launch list →</a>
-<a class="btn btn-red" href="https://discord.gg/k8mKZS4XHM" target="_blank" rel="noopener noreferrer" data-i18n="beta_discord">Join the community</a>
-</div>
-<p class="call-note" data-i18n="beta_note">Free on iOS &amp; Android · <a href="beta.html">About the beta</a></p>
-</div>
-</div>
-</section>
-
+<main>
 <section class="sec duel" id="duel">
 <div class="wrap">
 <p class="kicker reveal" data-i18n="duel_k">What's waiting</p>
 <h2 class="h2 reveal d1" data-i18n="duel_h">Duel.<br>Earn.<br>Climb.</h2>
 <ol class="beats">
-<li class="beat reveal rn12"><div class="ico img-ico"><img src="assets/icon-weapons.png" alt="" width="206" height="206"><b data-count="120" data-prefix="+">+0</b></div><span class="num">I</span><div><h3 data-i18n="beat1_h">Duel the world.</h3><p data-i18n="beat1_p">1v1 against outlaws everywhere. Win gold, loot and rank.</p></div></li>
+<li class="beat reveal rn12"><div class="ico img-ico"><img src="assets/icon-weapons.webp" alt="" width="206" height="206" loading="lazy"><b data-count="120" data-prefix="+">+0</b></div><span class="num">I</span><div><h3 data-i18n="beat1_h">Duel the world.</h3><p data-i18n="beat1_p">1v1 against outlaws everywhere. Win gold, loot and rank.</p></div></li>
 <li class="beat reveal rp10 d1"><div class="ico"><div class="streak"><b data-count="7">0</b><small data-i18n="streak">day streak</small></div></div><span class="num">II</span><div><h3 data-i18n="beat2_h">Daily bounties.</h3><p data-i18n="beat2_p">New challenges every day. Miss one, lose your streak.</p></div></li>
-<li class="beat reveal rn06 d2"><div class="ico img-ico pass"><img src="assets/icon-items.png" alt="" width="204" height="202"><i data-i18n="exclusive">Exclusive</i></div><span class="num">III</span><div><h3 data-i18n="beat3_h">Battle Pass.</h3><p data-i18n="beat3_p">Skins and iron you won't find in the shop.</p></div></li>
+<li class="beat reveal rn06 d2"><div class="ico img-ico pass"><img src="assets/icon-items.webp" alt="" width="204" height="202" loading="lazy"><i data-i18n="exclusive">Exclusive</i></div><span class="num">III</span><div><h3 data-i18n="beat3_h">Battle Pass.</h3><p data-i18n="beat3_p">Skins and iron you won't find in the shop.</p></div></li>
 </ol>
 </div>
 </section>
@@ -177,9 +165,9 @@
 <div class="finish reveal d2" role="tablist"><button type="button" role="tab" class="on" data-finish="" aria-selected="true" data-i18n="steel">Steel</button><button type="button" role="tab" data-finish="-silver" aria-selected="false" data-i18n="silver">Silver</button><button type="button" role="tab" data-finish="-gold" aria-selected="false" data-i18n="gold">Gold</button></div>
 </div>
 <div class="guns">
-<article class="gun reveal" data-gun="schofield" data-finish=""><div class="gun-img"><img src="assets/weapons/schofield.webp" alt="Schofield revolver" width="273" height="500"></div><h3 lang="en">Schofield</h3><p data-i18n="gun1_p">Balanced. Reliable. The classic.</p><span class="fin" data-i18n="steel">Steel</span></article>
-<article class="gun reveal d1" data-gun="navy" data-finish=""><div class="gun-img"><img src="assets/weapons/navy.webp" alt="Navy revolver" width="500" height="500"></div><h3 lang="en">Navy</h3><p data-i18n="gun2_p">Light. Quick. Dead on.</p><span class="fin" data-i18n="steel">Steel</span></article>
-<article class="gun reveal d2" data-gun="shotgun" data-finish=""><div class="gun-img"><img src="assets/weapons/shotgun.webp" alt="Shotgun" width="500" height="500"></div><h3 lang="en">Shotgun</h3><p data-i18n="gun3_p">Slow. Loud. No second chances.</p><span class="fin" data-i18n="steel">Steel</span></article>
+<article class="gun reveal" data-gun="schofield" data-finish=""><div class="gun-img"><img src="assets/weapons/schofield.webp" alt="Schofield revolver" width="273" height="500" loading="lazy"></div><h3 lang="en">Schofield</h3><p data-i18n="gun1_p">Balanced. Reliable. The classic.</p><span class="fin" data-i18n="steel">Steel</span></article>
+<article class="gun reveal d1" data-gun="navy" data-finish=""><div class="gun-img"><img src="assets/weapons/navy.webp" alt="Navy revolver" width="500" height="500" loading="lazy"></div><h3 lang="en">Navy</h3><p data-i18n="gun2_p">Light. Quick. Dead on.</p><span class="fin" data-i18n="steel">Steel</span></article>
+<article class="gun reveal d2" data-gun="shotgun" data-finish=""><div class="gun-img"><img src="assets/weapons/shotgun.webp" alt="Shotgun" width="500" height="500" loading="lazy"></div><h3 lang="en">Shotgun</h3><p data-i18n="gun3_p">Slow. Loud. No second chances.</p><span class="fin" data-i18n="steel">Steel</span></article>
 <article class="gun tease reveal d3"><div class="gun-img"><span class="q">?</span></div><h3 data-i18n="tease_h">Unknown</h3><p data-i18n="tease_p">Hangs on the wall. Not for sale. Yet.</p><span class="fin" data-i18n="tease_fin">More guns to come</span></article>
 </div>
 <div class="guns-hint" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
@@ -194,20 +182,20 @@
 <div class="board-head"><span data-i18n="season">Season IV</span><span class="seal">IV</span><span data-i18n="top_guns">Top guns</span></div>
 <div class="cols"><span>#</span><span></span><span data-i18n="gunslinger">Gunslinger</span><span data-i18n="reward">Reward</span></div>
 <ol class="rows">
-<li class="row" data-rank="1" data-elo="2481"><span class="rk">1</span><img class="badge" src="assets/star-diamond.png" alt=""><span class="nm"><em>DeadeyeDan</em></span><b class="elo">0</b></li>
-<li class="row" data-rank="2" data-elo="1996"><span class="rk">2</span><img class="badge" src="assets/star-platinum.png" alt=""><span class="nm"><em>La Veuve</em></span><b class="elo">0</b></li>
-<li class="row" data-rank="3" data-elo="1990"><span class="rk">3</span><img class="badge" src="assets/star-platinum.png" alt=""><span class="nm"><em>Tombstone Tim</em></span><b class="elo">0</b></li>
-<li class="row" data-rank="4" data-elo="1985"><span class="rk">4</span><img class="badge" src="assets/star-platinum.png" alt=""><span class="nm"><em>SixGun Sally</em></span><b class="elo">0</b></li>
-<li class="row you" data-rank="5" data-elo="1978"><span class="rk">5</span><img class="badge" src="assets/star-platinum.png" alt=""><span class="nm"><em>Outlaw_42</em><i data-i18n="you">You</i></span><b class="elo">0</b><span class="gain">+24</span></li>
+<li class="row" data-rank="1" data-elo="2481"><span class="rk">1</span><img class="badge" src="assets/star-diamond.webp" alt="" width="120" height="132" loading="lazy"><span class="nm"><em>DeadeyeDan</em></span><b class="elo">0</b></li>
+<li class="row" data-rank="2" data-elo="1996"><span class="rk">2</span><img class="badge" src="assets/star-platinum.webp" alt="" width="120" height="132" loading="lazy"><span class="nm"><em>La Veuve</em></span><b class="elo">0</b></li>
+<li class="row" data-rank="3" data-elo="1990"><span class="rk">3</span><img class="badge" src="assets/star-platinum.webp" alt="" width="120" height="132" loading="lazy"><span class="nm"><em>Tombstone Tim</em></span><b class="elo">0</b></li>
+<li class="row" data-rank="4" data-elo="1985"><span class="rk">4</span><img class="badge" src="assets/star-platinum.webp" alt="" width="120" height="132" loading="lazy"><span class="nm"><em>SixGun Sally</em></span><b class="elo">0</b></li>
+<li class="row you" data-rank="5" data-elo="1978"><span class="rk">5</span><img class="badge" src="assets/star-platinum.webp" alt="" width="120" height="132" loading="lazy"><span class="nm"><em>Outlaw_42</em><i data-i18n="you">You</i></span><b class="elo">0</b><span class="gain">+24</span></li>
 </ol>
 <p class="board-foot" data-i18n="board_foot">Win: take Reward Points. Lose: give some back. Seasons reset the board, not your legend.</p>
 </div>
 <div class="tiers">
-<div class="tier reveal" data-tier="rookie"><img class="badge" src="assets/star-bronze.png" alt=""><span data-i18n="rookie">Rookie</span><small>0</small></div>
-<div class="tier reveal d08" data-tier="vagabond"><img class="badge" src="assets/star-silver.png" alt=""><span data-i18n="vagabond">Vagabond</span><small>500</small></div>
-<div class="tier reveal d16" data-tier="outlaw"><img class="badge" src="assets/star-gold.png" alt=""><span data-i18n="outlaw">Outlaw</span><small>1,000</small></div>
-<div class="tier reveal here d24" data-tier="marshal"><i class="pin" data-i18n="you">You</i><img class="badge" src="assets/star-platinum.png" alt=""><span data-i18n="marshal">Marshal</span><small>1,500</small></div>
-<div class="tier reveal d32" data-tier="legend"><i class="pin" data-i18n="you">You</i><img class="badge" src="assets/star-diamond.png" alt=""><span data-i18n="legend">Legend</span><small>2,000</small></div>
+<div class="tier reveal" data-tier="rookie"><img class="badge" src="assets/star-bronze.webp" alt="" width="120" height="132" loading="lazy"><span data-i18n="rookie">Rookie</span><small>0</small></div>
+<div class="tier reveal d08" data-tier="vagabond"><img class="badge" src="assets/star-silver.webp" alt="" width="120" height="132" loading="lazy"><span data-i18n="vagabond">Vagabond</span><small>500</small></div>
+<div class="tier reveal d16" data-tier="outlaw"><img class="badge" src="assets/star-gold.webp" alt="" width="120" height="132" loading="lazy"><span data-i18n="outlaw">Outlaw</span><small>1,000</small></div>
+<div class="tier reveal here d24" data-tier="marshal"><i class="pin" data-i18n="you">You</i><img class="badge" src="assets/star-platinum.webp" alt="" width="120" height="132" loading="lazy"><span data-i18n="marshal">Marshal</span><small>1,500</small></div>
+<div class="tier reveal d32" data-tier="legend"><i class="pin" data-i18n="you">You</i><img class="badge" src="assets/star-diamond.webp" alt="" width="120" height="132" loading="lazy"><span data-i18n="legend">Legend</span><small>2,000</small></div>
 </div>
 </div>
 </section>
@@ -218,13 +206,17 @@
 <span class="nail tl"></span><span class="nail tr"></span><span class="nail bl"></span><span class="nail br"></span>
 <p class="poster-k" data-i18n="wanted">★ Wanted ★</p>
 <h2 class="poster-h" data-i18n="you_h">You.</h2>
-<p class="poster-p" id="posterP" data-i18n="poster_p">December 12, 3 PM Paris time. Be in the street. One telegram. No spam.</p>
+<p class="poster-p" id="posterP" data-i18n="poster_p">High Noon is out. Want the news? New seasons, skins and events. No spam.</p>
 <form class="form" novalidate data-endpoint="https://app.us7.list-manage.com/subscribe/post-json?u=4ce3532625e42c3aa5599476f&amp;id=47361efd00&amp;f_id=00c409e0f0">
 <div class="hp" aria-hidden="true"><input type="text" name="b_4ce3532625e42c3aa5599476f_47361efd00" tabindex="-1" autocomplete="off" value=""></div>
 <input type="email" name="EMAIL" placeholder="your@email.com" autocomplete="email" inputmode="email" required aria-label="Email address" data-i18n-aria="email_aria" dir="ltr">
-<button type="submit" class="btn btn-red" data-i18n="notify_me">Notify me</button>
+<button type="submit" class="btn btn-red" data-i18n="keep_posted">Keep me posted</button>
 </form>
-<p class="fine" data-i18n="fine">December 12 · App Store &amp; Google Play</p>
+<div class="stores poster-stores">
+<a class="store" href="https://apps.apple.com/app/id6811609069" target="_blank" rel="noopener noreferrer" data-store="ios"><span class="store-k" data-i18n="get_on">Get it on</span><span class="store-n" lang="en">App Store</span></a>
+<a class="store" href="https://play.google.com/store/apps/details?id=com.highnoon.reborn" target="_blank" rel="noopener noreferrer" data-store="android"><span class="store-k" data-i18n="get_on">Get it on</span><span class="store-n" lang="en">Google Play</span></a>
+</div>
+<p class="fine" data-i18n="fine">Free on App Store &amp; Google Play</p>
 <p class="done" hidden data-i18n="done">Telegram received.<br>See you in the street.</p>
 </div>
 <a class="discord" href="https://discord.gg/k8mKZS4XHM" target="_blank" rel="noopener noreferrer" data-i18n="discord">Or ride with the posse on Discord →</a>
@@ -253,6 +245,8 @@
 </div>
 </section>
 
+</main>
+
 <footer class="foot">
 <div class="wrap">
 <div class="foot-mark" lang="en">★ High Noon Reborn ★</div>
@@ -262,10 +256,7 @@
 </div>
 </footer>
 
-<div class="sticky" id="sticky"><div class="sticky-in"><span><span id="stickyK" data-i18n="launching">Out Dec 12</span><small id="stickyS" lang="en">App Store · Google Play</small></span><a class="btn btn-red" id="stickyBtn" href="#notify" data-i18n="notify_me">Notify me</a></div></div>
+<div class="sticky" id="sticky"><div class="sticky-in"><span><span id="stickyK" data-i18n="ribbon">Out now</span><small id="stickyS" lang="en">iOS · Android</small></span><a class="btn btn-red" id="stickyBtn" href="#top" data-i18n="download">Download</a></div></div>
 
-<script src="assets/consent.js?v=20261126a" data-pixel="1439385060968025"></script>
-<script src="assets/landing.js?v=20261212a"></script>
-<script src="assets/nav.js?v=20261223b"></script>
 </body>
 </html>
