@@ -9,7 +9,7 @@ If patch.css, patch.js, nav.css or nav.js changes, bump ASSETS below (and ?v= of
 """
 import datetime, html, json, pathlib, re, sys
 
-ASSETS = "20261223d"
+ASSETS = "20261223e"
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 DATA = json.loads((pathlib.Path(__file__).parent / "notes.json").read_text(encoding="utf-8"))
 MONTHS = {
