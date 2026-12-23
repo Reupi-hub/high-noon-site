@@ -1,7 +1,7 @@
 {
 "app": [
 {"v": "1.0.3", "date": "2026-12-23",
- "title": {"en": "The Fair Draw Update", "ar": "تحديث الاستلال العادل"},
+ "title": {"en": "The Fair Draw Update", "ar": "تحديث المبارزة العادلة"},
  "lede": {"en": "Fairer duels, a stronger Schofield, and a sheriff who finally teaches you how to draw.", "ar": "مبارزات أكثر عدلًا، ومسدس سكوفيلد أقوى، وشريف يعلّمك أخيرًا كيف تسحب سلاحك."},
  "topics": [
  {"en": "Duels", "ar": "المبارزات", "items": [
