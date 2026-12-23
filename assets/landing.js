@@ -18,13 +18,14 @@ steel: 'فولاذ', silver: 'فضة', gold: 'ذهب',
 gun1_p: 'متوازن. موثوق. الكلاسيكي.', gun2_p: 'خفيف. سريع. لا يخطئ.', gun3_p: 'بطيء. صاخب. لا فرصة ثانية.',
 tease_h: 'مجهول', tease_p: 'معلّق على الجدار. ليس للبيع. ليس بعد.', tease_fin: 'المزيد من الأسلحة قادم',
 ranked_k: 'التصنيف · المواسم', ranked_h: 'تسلّق السلّم.', ranked_p: 'كل مبارزة تحرّك مكافأتك. وكل موسم يتوّج أساطير جديدة.',
-season: 'الموسم الرابع', top_guns: 'أفضل المسلّحين', gunslinger: 'المبارز', reward: 'المكافأة', you: 'أنت',
+season: 'الموسم الأول', top_guns: 'أفضل المسلّحين', gunslinger: 'المبارز', reward: 'المكافأة', you: 'أنت',
 board_foot: 'اربح تأخذ نقاط مكافأة. اخسر تُعِد بعضها. المواسم تُصفّر اللوحة، لا أسطورتك.',
 rookie: 'مبتدئ', vagabond: 'متشرّد', outlaw: 'طريد', marshal: 'مارشال', legend: 'أسطورة',
 wanted: '★ مطلوب ★', you_h: 'أنت.', poster_p: 'High Noon متوفر الآن. تريد الأخبار؟ مواسم وسكنات وأحداث جديدة. بلا إزعاج.',
 keep_posted: 'أبقني على اطلاع', email_aria: 'البريد الإلكتروني', fine: 'مجاناً على App Store و Google Play',
 done: 'وصلت البرقية.<br>نراك في الشارع.', done_confirm: 'أُرسلت البرقية.<br>أكّدها من بريدك.',
-err_generic: 'حدث خطأ ما. حاول مجدداً.', err_network: 'تعذّر الوصول إلى التلغراف. حاول مجدداً.',
+mail_note: 'الأخبار عبر البريد الإلكتروني. يمكنك إلغاء الاشتراك في أي وقت. <a href="/privacy/">سياسة الخصوصية</a>',
+err_email: 'تحقّق من عنوان بريدك الإلكتروني.', err_refused: 'لم يُقبل هذا العنوان. جرّب عنواناً آخر.', err_network: 'تعذّر الوصول إلى التلغراف. حاول مجدداً.',
 discord: 'أو انضم إلى الفرقة على Discord ←',
 draw_k: 'أثبت ذلك', draw_h: 'ما مدى سرعة سحبك؟', draw_p: 'اضغط عندما يرنّ الجرس. ليس قبله.',
 round_one: 'الجولة الأولى', ready: 'مستعد؟', tap_saddle: 'اضغط للاستعداد', saddle_up: 'استعد', your_best: 'أفضل وقت لك', arena_aria: 'اختبار سرعة رد الفعل',
@@ -44,7 +45,7 @@ const langBtn = $('#lang');
 if (langBtn) {
 const next = LANG === 'ar' ? 'en' : 'ar';   // hero.js already set the label; repeated here in case it did not load
 langBtn.textContent = next === 'ar' ? 'عربي' : 'EN'; langBtn.lang = next;
-langBtn.addEventListener('click', () => { try { localStorage.setItem('hn_lang', next); } catch {} const q = new URLSearchParams(location.search); q.set('lang', next); location.href = location.pathname + '?' + q.toString(); });
+langBtn.addEventListener('click', () => { try { localStorage.setItem('hn_lang', next); } catch {} const q = new URLSearchParams(location.search); q.set('lang', next); location.search = q.toString(); });
 }
 
 // anchors
@@ -140,10 +141,12 @@ setTimeout(() => $$('.tier').forEach(t => t.classList.toggle('here', t.dataset.t
 // notify form -> Mailchimp (JSONP endpoint of the audience signup form)
 const form = $('.form');
 if (form) {
-const inp = $('input[type=email]', form), hp = $('.hp input', form), done = $('.done'), fine = $('.fine'), btn = $('button', form);
+const inp = $('input[type=email]', form), hp = $('.hp input', form), done = $('.done'), note = $('.form-err', form), fine = $('.fine'), btn = $('button', form);
 const endpoint = form.dataset.endpoint;
 const finish = msg => { px('Lead'); form.hidden = true; fine.hidden = true; done.hidden = false; if (/confirm/i.test(msg)) done.innerHTML = tr('done_confirm', 'Telegram sent.<br>Confirm it in your inbox.'); };
-const fail = msg => { btn.disabled = false; form.classList.add('err'); setTimeout(() => form.classList.remove('err'), 500); if (msg) { fine.textContent = msg.replace(/<[^>]*>/g, '').replace(/^\d+ - /, ''); } };
+const fail = (msg, wrong) => { btn.disabled = false; form.classList.add('err'); setTimeout(() => form.classList.remove('err'), 500); note.textContent = msg; if (wrong) { inp.setAttribute('aria-invalid', 'true'); inp.focus(); } };   // wrong: the address itself is the problem
+const clear = () => { note.textContent = ''; inp.removeAttribute('aria-invalid'); };
+inp.addEventListener('input', clear);
 const subscribe = email => new Promise((resolve, reject) => {
 const cb = 'hnmc' + Date.now();
 const s = document.createElement('script');
@@ -159,14 +162,14 @@ document.head.appendChild(s);
 form.addEventListener('submit', async e => {
 e.preventDefault();
 const email = inp.value.trim();
-if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { fail(); inp.focus(); return; }
+if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { fail(tr('err_email', 'Check your email address.'), true); return; }
 if (!endpoint) { location.href = 'mailto:contact@high-noon.co?subject=' + encodeURIComponent('Notify me when High Noon launches') + '&body=' + encodeURIComponent('Please add ' + email + ' to the launch list.'); return; }
-btn.disabled = true;
+clear(); btn.disabled = true;
 try {
 const r = await subscribe(email);
 if (r && r.result === 'success') finish(r.msg || '');
 else if (r && /already/i.test(r.msg || '')) finish('');
-else fail((r && r.msg) || tr('err_generic', 'Something went wrong. Try again.'));
+else fail(tr('err_refused', 'This address was not accepted. Try another one.'), true);
 } catch (err) { fail(tr('err_network', 'Could not reach the telegraph. Try again.')); }
 });
 }
@@ -209,7 +212,11 @@ render();
 
 // outbound / intent clicks
 $$('a[href*="discord.gg"]').forEach(a => a.addEventListener('click', () => px('DiscordClick', {}, true)));
-document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('.store'); if (a) px('StoreButtonClick', { store: $('.store-n', a).textContent }, true); });
+// every link to one of our two stores, sticky button included; the event name and `store` values are used by a Meta conversion and an audience: keep them
+document.addEventListener('click', e => {
+const a = e.target.closest && e.target.closest('a[href*="//apps.apple.com/"], a[href*="//play.google.com/"]'); if (!a) return;
+px('StoreButtonClick', { store: a.hostname === 'apps.apple.com' ? 'App Store' : 'Google Play', place: a.closest('#sticky') ? 'sticky' : a.closest('.hero') ? 'hero' : 'notify', lang: LANG }, true);
+});
 
 // sticky CTA — visible from the top, hidden only over the notify form & the draw game
 const sticky = $('#sticky'), notify = $('#notify'), draw = $('#draw');

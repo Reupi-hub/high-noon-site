@@ -57,7 +57,7 @@ if (langBtn) {
 const next = LANG === 'ar' ? 'en' : 'ar';
 langBtn.textContent = next === 'ar' ? 'عربي' : 'EN';
 langBtn.lang = next; langBtn.setAttribute('aria-label', next === 'ar' ? 'العربية' : 'English');
-langBtn.addEventListener('click', () => { try { localStorage.setItem('hn_lang', next); } catch {} const q = new URLSearchParams(location.search); q.set('lang', next); location.href = location.pathname + '?' + q.toString(); });
+langBtn.addEventListener('click', () => { try { localStorage.setItem('hn_lang', next); } catch {} const q = new URLSearchParams(location.search); q.set('lang', next); location.search = q.toString(); });
 }
 
 // anchors

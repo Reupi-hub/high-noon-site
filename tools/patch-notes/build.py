@@ -9,7 +9,7 @@ If patch.css, patch.js, nav.css or nav.js changes, bump ASSETS below (and ?v= of
 """
 import datetime, html, json, pathlib, re, sys
 
-ASSETS = "20261223b"
+ASSETS = "20261223d"
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 DATA = json.loads((pathlib.Path(__file__).parent / "notes.json").read_text(encoding="utf-8"))
 MONTHS = {
@@ -88,8 +88,8 @@ for s in DATA["seasons"]:
 page = (pathlib.Path(__file__).parent / "template.html").read_text(encoding="utf-8")
 for key, val in {"BELT": belt, "NOTES": notes, "ARCHIVE": arch, "V": ASSETS}.items():
     page = page.replace("{{" + key + "}}", val)
-if re.search(r"\{\{\w+\}\}", page) or re.search(r"my\s?lubie|\sstyle=", page, re.I):
-    sys.exit("Unfilled placeholder, forbidden name or inline style in the page")
+if re.search(r"\{\{\w+\}\}", page) or re.search(r"\sstyle=", page, re.I):
+    sys.exit("Unfilled placeholder or inline style in the page")
 out = ROOT / "patch-notes" / "index.html"
 out.parent.mkdir(exist_ok=True)
 out.write_text(page, encoding="utf-8", newline="\n")

@@ -9,7 +9,7 @@ if (langBtn) {
 const next = AR ? 'en' : 'ar';
 langBtn.textContent = AR ? 'EN' : 'عربي';
 langBtn.lang = next; langBtn.setAttribute('aria-label', AR ? 'English' : 'العربية');
-langBtn.addEventListener('click', () => { try { localStorage.setItem('hn_lang', next); } catch {} const q = new URLSearchParams(location.search); q.set('lang', next); location.href = location.pathname + '?' + q.toString(); });
+langBtn.addEventListener('click', () => { try { localStorage.setItem('hn_lang', next); } catch {} const q = new URLSearchParams(location.search); q.set('lang', next); location.search = q.toString(); });
 }
 
 // a link such as /patch-notes/#v3.2.0 unfolds that note

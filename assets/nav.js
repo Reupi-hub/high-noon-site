@@ -1,5 +1,12 @@
-// Site menu (home, patch notes, support): Arabic labels + the button that opens it on small screens.
+// Shared by home, patch notes and support: the menu (Arabic labels, button on small screens) and the origin carried by the Google Play links.
 (() => {
+// Google Play tells us where an install came from: the campaign of the link that brought the visitor here, else the spot on the site
+const from = new URLSearchParams(location.search), utm = (k, or) => (from.get(k) || '').replace(/[^\w.-]/g, '').slice(0, 40) || or;
+document.querySelectorAll('a[href*="//play.google.com/"]').forEach(a => {
+const spot = a.closest('#sticky') ? 'sticky' : a.closest('.hero') ? 'hero' : a.closest('#notify') ? 'notify' : 'patch_notes', u = new URL(a.href);
+u.searchParams.set('referrer', new URLSearchParams({ utm_source: utm('utm_source', 'high-noon.co'), utm_medium: utm('utm_medium', 'website'), utm_campaign: utm('utm_campaign', 'site_' + spot) }).toString());
+a.href = u.href;
+});
 const nav = document.querySelector('.nav'), btn = document.getElementById('navBtn');
 if (!nav || !btn) return;
 if (document.documentElement.lang === 'ar') {

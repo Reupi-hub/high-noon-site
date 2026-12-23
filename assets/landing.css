@@ -231,6 +231,10 @@ hn-fit{display:none}
 .form input::placeholder{color:#9a7a4a}
 .form input:focus{border-color:var(--red);box-shadow:inset 0 2px 6px rgba(74,44,10,.25),0 0 0 3px rgba(184,64,32,.25)}
 .form.err input{border-color:var(--red);animation:shake .4s}
+.form-err{font:700 15px/1.35 var(--f-body);color:#8A1F0C;text-align:center}
+.form-err:empty{margin-top:-12px}
+.form-note{font:14px/1.45 var(--f-body);color:#5a3010;text-align:center}
+.form-note a{color:inherit;text-decoration:underline}
 .fine{margin-top:16px;font:11px var(--f-type);letter-spacing:.24em;text-transform:uppercase;color:#6B3A12}
 .done{margin-top:24px;font:400 24px/1.2 var(--f-display);color:#2f7a2a;text-shadow:0 1px 0 rgba(255,235,180,.6)}
 .done[hidden]{display:none}
