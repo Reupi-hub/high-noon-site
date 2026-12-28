@@ -1,5 +1,13 @@
 // Language pick, run before first paint: ?lang=ar|en > saved choice (EN/AR button) > first browser language ("ar" prefix).
 // Sets <html lang dir> so the RTL stylesheet applies at once; landing.js then swaps the strings. No geolocation, no third party.
+// A visitor who turned the Meta Pixel off on high-noon.co keeps that choice here: the old domain passes it on as ?hn_ads=0
+// (localStorage does not follow a change of domain). Saved in the format of consent.js, which runs after this file.
+(() => {
+const u = new URL(location.href);
+if (u.searchParams.get('hn_ads') !== '0') return;
+try { localStorage.setItem('hn_consent', JSON.stringify({ v: 1, ads: false, t: Date.now() })); } catch {}
+u.searchParams.delete('hn_ads'); history.replaceState(history.state, '', u);
+})();
 (() => {
 const L = ['en', 'ar'], q = new URLSearchParams(location.search).get('lang');
 let lang = L.includes(q) ? q : null;
