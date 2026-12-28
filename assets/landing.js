@@ -163,7 +163,7 @@ form.addEventListener('submit', async e => {
 e.preventDefault();
 const email = inp.value.trim();
 if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { fail(tr('err_email', 'Check your email address.'), true); return; }
-if (!endpoint) { location.href = 'mailto:contact@high-noon.co?subject=' + encodeURIComponent('Notify me when High Noon launches') + '&body=' + encodeURIComponent('Please add ' + email + ' to the launch list.'); return; }
+if (!endpoint) { location.href = 'mailto:contact@highnoonreborn.com?subject=' + encodeURIComponent('Notify me when High Noon launches') + '&body=' + encodeURIComponent('Please add ' + email + ' to the launch list.'); return; }
 clear(); btn.disabled = true;
 try {
 const r = await subscribe(email);
