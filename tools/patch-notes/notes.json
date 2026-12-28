@@ -1,5 +1,33 @@
 {
 "app": [
+{"v": "1.0.4", "date": "2026-12-28",
+ "title": {"en": "The Sniper Update", "ar": "تحديث بندقية القنص"},
+ "lede": {"en": "A new weapon, rebalanced guns, and a new skin deal every day.", "ar": "سلاح جديد، وأسلحة أكثر توازنًا، وعرض جديد على زيّ كل يوم."},
+ "topics": [
+ {"en": "Duels", "ar": "المبارزات", "items": [
+  {"en": ["New weapon: the Sniper Rifle.", "One bullet, one scope. Hold to aim, release to shoot. From level 9, for 1,800 gold."], "ar": ["سلاح جديد: بندقية القنص.", "رصاصة واحدة ومنظار واحد. اضغط مطولًا للتصويب، ثم ارفع إصبعك للإطلاق. من المستوى 9، مقابل 1,800 ذهب."]},
+  {"en": ["OG Shotgun buffed.", "All three versions hit harder: +2 damage to the body, +3 to the head."], "ar": ["بندقية OG أقوى.", "النسخ الثلاث تصيب بقوة أكبر: ‎+2 ضرر في الجسم و‎+3 في الرأس."]},
+  {"en": ["Schofield Silver and Gold.", "They now fire at the same speed as the base Schofield. Their damage does not change."], "ar": ["سكوفيلد الفضي والذهبي.", "يطلقان الآن بسرعة سكوفيلد الأساسي نفسها. الضرر لم يتغيّر."]},
+  {"en": ["New weapon levels and prices.", "There is a new weapon to unlock every 2 levels. What you own stays yours."], "ar": ["مستويات وأسعار جديدة للأسلحة.", "سلاح جديد تفتحه كل مستويين. وكل ما تملكه يبقى لك."]},
+  {"en": ["Shorter lasso.", "Opponents now hang for 3, 4 or 5 seconds, depending on the lasso, and swing a little."], "ar": ["لاسو أقصر.", "يبقى الخصم معلقًا 3 أو 4 أو 5 ثوانٍ حسب نوع اللاسو، ويتأرجح قليلًا."]},
+  {"en": ["Opponent gone?", "After 10 seconds offline, you can shoot them down and take the win."], "ar": ["غادر خصمك؟", "بعد 10 ثوانٍ من انقطاع اتصاله، يمكنك إسقاطه والفوز بالمبارزة."]}]},
+ {"en": "Style", "ar": "المظهر", "items": [
+  {"en": ["Skin of the Day.", "One skin at 10% off, for 24 hours."], "ar": ["زيّ اليوم.", "زيّ واحد بخصم 10% لمدة 24 ساعة."]},
+  {"en": ["White Pearl and Blue Steel.", "Two new weapon skins for the Navy, the Schofield, the Shotgun and the Sniper Rifle. White Pearl costs 160 Wampum, Blue Steel 110."], "ar": ["White Pearl وBlue Steel.", "زيّان جديدان لأسلحة نيفي وسكوفيلد والبندقية وبندقية القنص. سعر White Pearl هو 160 وامبوم، وBlue Steel 110."]},
+  {"en": ["Cutthroat Cole.", "A new outfit, for 90 Wampum."], "ar": ["Cutthroat Cole.", "زيّ جديد مقابل 90 وامبوم."]},
+  {"en": ["Navy redesigned.", "It has a new look, and the hammer moves with every shot."], "ar": ["تصميم جديد لمسدس نيفي.", "شكل جديد، والمطرقة تتحرك مع كل طلقة."]},
+  {"en": ["Skins in Wampum only.", "The 4 skins that were sold for gold now cost 15 to 60 Wampum."], "ar": ["الأزياء بالوامبوم فقط.", "الأزياء الأربعة التي كانت تُباع بالذهب أصبح سعرها من 15 إلى 60 وامبوم."]}]},
+ {"en": "In town", "ar": "في البلدة", "items": [
+  {"en": ["Friends first.", "Your online friends now show up first in town."], "ar": ["الأصدقاء أولًا.", "أصدقاؤك المتصلون يظهرون الآن أولًا في البلدة."]},
+  {"en": ["Call outs everywhere.", "You can now be challenged even while you are in the menus."], "ar": ["التحديات في كل مكان.", "يمكن الآن أن يصلك التحدي حتى وأنت في القوائم."]},
+  {"en": ["More to do, more to celebrate.", "6 new Daily Bounty quests, and a brand new level-up screen."], "ar": ["مهام أكثر واحتفال أجمل.", "6 مهام جديدة لمكافأة اليوم، وشاشة جديدة كليًا عند الوصول إلى مستوى جديد."]},
+  {"en": ["Short on gold?", "Convert just the Wampum you need when you buy a weapon."], "ar": ["ينقصك الذهب؟", "حوّل فقط ما تحتاجه من الوامبوم عند شراء سلاح."]}]},
+ {"en": "Also fixed", "ar": "إصلاحات أخرى", "items": [
+  {"en": ["Friend challenges.", "Some never showed up."], "ar": ["تحديات الأصدقاء.", "كان بعضها لا يظهر أبدًا."]},
+  {"en": ["Invisible opponents.", "An opponent could stay invisible in a duel."], "ar": ["خصوم غير مرئيين.", "كان الخصم قد يبقى غير مرئي أثناء المبارزة."]},
+  {"en": ["Tutorial on small phones.", "Some buttons were off screen."], "ar": ["الشرح على الهواتف الصغيرة.", "كانت بعض الأزرار خارج الشاشة."]},
+  {"en": ["Update required.", "You need 1.0.4 to keep playing."], "ar": ["التحديث مطلوب.", "تحتاج إلى النسخة 1.0.4 لمواصلة اللعب."]}]}
+ ]},
 {"v": "1.0.3", "date": "2026-12-23",
  "title": {"en": "The Fair Draw Update", "ar": "تحديث المبارزة العادلة"},
  "lede": {"en": "Fairer duels, a stronger Schofield, and a sheriff who finally teaches you how to draw.", "ar": "مبارزات أكثر عدلًا، ومسدس سكوفيلد أقوى، وشريف يعلّمك أخيرًا كيف تسحب سلاحك."},
