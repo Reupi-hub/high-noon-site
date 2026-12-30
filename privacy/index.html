@@ -22,7 +22,7 @@
 <div class="page-head">
 <p class="kicker">The fine print</p>
 <h1 class="page-title">Privacy Policy</h1>
-<p class="updated">Last updated: December 28, 2026</p>
+<p class="updated">Last updated: December 30, 2026</p>
 </div>
 
 <main class="doc">
@@ -31,12 +31,13 @@
 
 <h2>Data we collect in the game</h2>
 <ul>
-<li><strong>Account identity.</strong> You sign in with Google, with Apple (on iOS), or with an email address and a password. The name and email address your identity provider shares, or the address you type, are kept with your sign-in record in Google Firebase Authentication: they are not part of your game profile and other players never see them. With Apple’s “Hide My Email” you may share a private relay address instead of your real one — that works fine. With an email address, we send it a confirmation link; your password is handled by Firebase Authentication and we never see it. If you turn on two-step verification, the secret key of your authenticator app is kept by the same service.</li>
+<li><strong>Account identity.</strong> You sign in with Google, with Apple (on iOS), or with an email address. The name and email address your identity provider shares, or the address you type, are kept with your sign-in record in Google Firebase Authentication: they are not part of your game profile and other players never see them. With Apple’s “Hide My Email” you may share a private relay address instead of your real one — that works fine. With an email address, we send it a sign-in code or a confirmation link. The codes are sent by our email provider Resend, which receives your address to deliver them. If your account has a password, Firebase Authentication handles it and we never see it. If you turn on two-step verification, the secret key of your authenticator app is kept by the same service.</li>
+<li><strong>First steps without an account.</strong> When you open the game without being signed in, we record the first steps made on this phone (opening the game, tutorial, account screen), the phone’s system (iOS or Android) and the sign-in method you choose. They are stored under a random number created by the app, without your name or email address. The game’s database deletes them after 60 days; we keep a copy for statistics, also without your name or email address. To limit abuse of this and of the sign-in codes, our servers keep an encoded form of your IP address for about two days.</li>
 <li><strong>Game profile and gameplay data.</strong> Your chosen username, battle tag, level, experience, in-game currencies, inventory, match history, rank and season statistics, achievements, bounty progress, Frontier Pass progress, and friend list.</li>
 <li><strong>Account history.</strong> Every change to your game profile and Frontier Pass is recorded in a history attached to your account: what changed (for example gold, wampum, experience, level, rank or items), the value before and after, and the action that caused it (a duel result, a reward, a purchase). We use it to answer support requests, give back anything lost to a bug, and detect cheating and fraud. It is deleted with your account.</li>
 <li><strong>Season records.</strong> When a season ends, and when the beta ended, we keep a copy of your game profile at that moment, so that rewards and items from past seasons can be returned to you. They are deleted with your account.</li>
 <li><strong>Online presence.</strong> Whether you are currently online, in the lobby, or in a duel — shown to other players (e.g. in the lobby carousel and friend list).</li>
-<li><strong>Device motion (gyroscope).</strong> The app uses the gyroscope to aim during duels. Motion data is processed on your device only and is never transmitted or stored.</li>
+<li><strong>Device motion (gyroscope).</strong> The app uses the gyroscope to aim during duels. We do not keep the full movement of your phone. For some duels, we record how the phone moved around the draw, and keep it with the gameplay analytics described below. We may also record, for each shot, where your crosshair and your opponent were and what the bullet hit. We use this to improve the aim and to check that duels are fair. The shots are deleted after 60 days.</li>
 <li><strong>Player reports and blocks.</strong> If you report or block another player, we store the report (who reported whom, the reason, and an optional note) or your block list, to moderate the game and keep abusive players away from you.</li>
 <li><strong>Bug reports.</strong> If you send a bug report, we store what you write, the category, your player ID, username and battle tag, the app version, device model, OS version and language, the screen or duel concerned, and the app session ID (to match the report with the analytics events below). We use it only to fix the game and, during the beta, to award bug-bounty rewards. A short notice without your name or your text (report number, category, app version, device model) is posted in our team’s private Discord channel. Bug reports are deleted with your account, and at the latest 12 months after the game’s official launch.</li>
 </ul>
@@ -47,27 +48,27 @@
 <h2>Diagnostics &amp; analytics</h2>
 <ul>
 <li><strong>Crash and error reports.</strong> If the app crashes or hits an error, a technical report (error message, stack trace, the screen you were on, device model, OS version, app version, and your player ID so we can help with support requests) is stored in our own database, with the analytics below. It is not sent to any third party and contains no advertising identifier.</li>
-<li><strong>Gameplay analytics.</strong> We log product events first-party into our own database (screens visited, buttons tapped, sign-in method, match funnel and duel statistics such as draw time, accuracy and smoothness, device model and OS version, the region and time zone set on your phone, and the response time of our servers) to improve the game and tune fair-play protections. Apart from the few steps listed under “Advertising measurement” below, and only if you accept it, this data is never shared with third parties.</li>
+<li><strong>Gameplay analytics.</strong> We log product events first-party into our own database (screens visited, buttons tapped, sign-in method, match funnel and duel statistics such as draw time, accuracy and smoothness, device model and OS version, the region and time zone set on your phone, and the response time of our servers) to improve the game and tune fair-play protections. Apart from what is listed under “Advertising measurement” below, and only if you accept it, this data is never shared with third parties.</li>
 </ul>
 
 <h2>Advertising measurement</h2>
 <ul>
-<li><strong>Only if you accept.</strong> We advertise the game on Facebook and Instagram. From the app versions released in December 2026, the app asks at first launch whether you accept advertising measurement; you can change your answer at any time in <strong>Menu → Settings → Account</strong>. If you refuse, the measurement software is never started and nothing is sent to Meta.</li>
-<li><strong>What Meta receives if you accept.</strong> That this device installed the app, each time the app is opened, and these steps: account created, first duel finished, level 5 reached. Real purchases (amount and currency, not your payment details) are reported to Meta by our purchase-validation provider RevenueCat. With them Meta receives technical data about the device (model, system version, IP address) and an identifier of this install. On iPhone, the advertising identifier is included only if you also allow tracking when iOS asks you; on Android, the advertising ID is included.</li>
-<li><strong>What it is used for.</strong> Meta Platforms uses this data to tell us which of our ads led to an install or a purchase, and to deliver our ads better. Your username, email address, friends and gameplay are not sent.</li>
+<li><strong>Only if you accept.</strong> We advertise the game on Facebook and Instagram. The app asks whether you accept advertising measurement, at first launch or after your first duel outside the tutorial, depending on the version of the app. You can change your answer at any time in <strong>Menu → Settings → Account</strong>. Your answer is saved on the phone, so each phone you play on asks you. If you refuse, the measurement software is not started on that phone and it sends nothing to Meta. If you accepted before with the same account, on another phone or before reinstalling the game, your purchases can still be reported to Meta.</li>
+<li><strong>What Meta receives if you accept.</strong> That this device installed the app, each time the app is opened and how long each session lasts, and these steps: account created (with your sign-in method: Google, Apple or email), tutorial finished, level 5 reached. Real purchases (amount and currency, not your payment details) are reported to Meta by our purchase-validation provider RevenueCat. With them Meta receives technical data about the device (model, system version, IP address) and an identifier of this install. On iPhone, the advertising identifier is included only if you also allow tracking when iOS asks you; on Android, the advertising ID is included.</li>
+<li><strong>What it is used for.</strong> Meta Platforms uses this data to tell us which of our ads led to an install or a purchase, and to deliver our ads better. This measurement does not send your username, your email address or your friends, nor any gameplay other than what is listed above. For the separate use of email addresses, see “Ads on Facebook and Instagram” below.</li>
 </ul>
 
 <h2>What we do NOT do</h2>
 <ul>
 <li>No ads are shown in the game.</li>
-<li>No sale of your personal data. The only sharing for advertising is the measurement described above, and only if you accepted it.</li>
+<li>No sale of your personal data. The only sharing for advertising is what this policy describes: the measurement above, only if you accepted it, and the Meta Pixel and the email matching explained under “This website”.</li>
 </ul>
 
 <h2>Where your data lives</h2>
-<p>Game data is stored in Google Firebase (Cloud Firestore and Realtime Database) on servers in the European Union (Belgium and France). Sign-in records are handled by Google Firebase Authentication, a Google service that may process them outside the European Union. Data is encrypted in transit (HTTPS).</p>
+<p>Game data is stored in Google Firebase (Cloud Firestore and Realtime Database), with a copy for statistics in Google BigQuery, on servers in the European Union (Belgium and France). Sign-in records are handled by Google Firebase Authentication, a Google service that may process them outside the European Union. Data is encrypted in transit (HTTPS).</p>
 
 <h2>Purchases</h2>
-<p>In the app, the Frontier Pass and wampum packs are sold through the <strong>App Store</strong> or <strong>Google Play</strong>, which process the payment. Our purchase-validation provider RevenueCat receives the purchase record (product, transaction ID, date, store) linked to your player ID, so the purchase can be credited to your account and the pass restored on a new device. We never receive your payment details.</p>
+<p>In the app, the Frontier Pass and wampum packs are sold through the <strong>App Store</strong> or <strong>Google Play</strong>, which process the payment. Our purchase-validation provider RevenueCat receives your player ID when you sign in, even if you buy nothing, then the record of each purchase (product, transaction ID, date, store), so the purchase can be credited to your account and the pass restored on a new device. If you accepted advertising measurement, it also receives the identifiers needed to report your purchases to Meta. We never receive your payment details.</p>
 <p>The former browser version sold optional items through Stripe, and the “Support the devs” link on our beta page opens a Stripe payment page. Stripe processes those payments; we keep a record of the transaction (not card details) for legal and accounting purposes.</p>
 
 <h2>Services we rely on</h2>
@@ -77,7 +78,7 @@
 <li><strong>Apple App Store, Google Play and RevenueCat</strong> — purchases (see above).</li>
 <li><strong>Meta</strong> — advertising measurement in the app, only if you accept it (see above).</li>
 <li><strong>Discord</strong> — our community server is a third-party service with its own privacy policy. We only see what you choose to post there.</li>
-<li><strong>Mailchimp</strong>, <strong>Resend</strong>, <strong>Meta</strong> (the Meta Pixel and ad matching) and <strong>GitHub Pages</strong> — our emails, this website and our ads (see below).</li>
+<li><strong>Mailchimp</strong>, <strong>Resend</strong>, <strong>Meta</strong> (the Meta Pixel and ad matching) and <strong>GitHub Pages</strong> — our emails (sign-in codes included), this website and our ads (see below).</li>
 </ul>
 
 <h2>This website</h2>
@@ -91,7 +92,7 @@
 </ul>
 
 <h2>Account deletion</h2>
-<p>You can delete your account at any time from inside the app: <strong>Menu → Settings → Account → Delete Account</strong>. This permanently removes your profile, match history, account history, season records, inventory, friends, friend requests and challenges, bug reports, analytics and crash reports, presence data, and sign-in record. Some non-personal records are retained where required (payment records for legal/accounting purposes, and anonymized anti-cheat audit entries).</p>
+<p>You can delete your account at any time from inside the app: <strong>Menu → Settings → Account → Delete Account</strong>. This permanently removes your profile, match history, account history, season records, inventory, friends, friend requests and challenges, bug reports, analytics and crash reports, shot records, presence data, and sign-in record. Some non-personal records are retained where required (payment records for legal/accounting purposes, and anonymized anti-cheat audit entries).</p>
 <p>No longer have the app? See <a href="../delete-account/">how to request deletion without the app</a>.</p>
 
 <h2>Your rights</h2>
