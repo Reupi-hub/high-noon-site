@@ -1,5 +1,31 @@
 {
 "app": [
+{"v": "1.0.5", "date": "2027-01-01",
+ "title": {"en": "The Diamond Update", "ar": "تحديث الألماس"},
+ "lede": {"en": "12 exclusive rewards to earn, a brand new Skins screen, and a repainted town.", "ar": "12 جائزة حصرية تفوز بها، وشاشة أزياء جديدة كليًا، وبلدة بحلّة جديدة."},
+ "topics": [
+ {"en": "Duels", "ar": "المبارزات", "items": [
+  {"en": ["Ready to fire?", "A new bar fills up between two shots and turns green when your gun can shoot."], "ar": ["جاهز للإطلاق؟", "شريط جديد يمتلئ بين كل طلقتين، ويصير أخضر عندما يكون سلاحك جاهزًا."]},
+  {"en": ["Hear them hurt.", "Your opponent now cries out when your bullet hits."], "ar": ["اسمع ألمهم.", "صار خصمك يصرخ عندما تصيبه رصاصتك."]},
+  {"en": ["New duel street.", "It is fully repainted, with a sunset during the Sundown Showdown."], "ar": ["شارع مبارزة جديد.", "مرسوم من جديد بالكامل، مع غروب الشمس خلال مواجهة الغروب."]},
+  {"en": ["Shotgun wins.", "Some kills were counted as defeats. This is fixed."], "ar": ["انتصارات البندقية.", "بعض الانتصارات كانت تُحسب هزائم. تم إصلاح ذلك."]}]},
+ {"en": "Achievements", "ar": "الإنجازات", "items": [
+  {"en": ["Diamond rewards.", "6 skins and 6 emotes you can't buy, only earn. You can see them before you win them."], "ar": ["جوائز ماسية.", "6 أزياء و6 تعابير لا تُشترى، بل تُكسب فقط. ويمكنك مشاهدتها قبل أن تفوز بها."]},
+  {"en": ["New: Eagle Eye.", "The Sniper Rifle now has its own achievement. Your past wins already count."], "ar": ["جديد: عين الصقر.", "صار لبندقية القنص إنجازها الخاص. انتصاراتك السابقة محسوبة."]},
+  {"en": ["Dynamiter.", "Dynamite kills against real players now count."], "ar": ["خبير الديناميت.", "إسقاط لاعبين حقيقيين بالديناميت صار يُحسب."]}]},
+ {"en": "Style", "ar": "المظهر", "items": [
+  {"en": ["Skins screen reworked.", "It has clear sections, sorted by rarity, and shows the skins of past seasons too."], "ar": ["شاشة الأزياء بتصميم جديد.", "أقسام واضحة مرتبة حسب الندرة، ومعها أزياء المواسم السابقة."]},
+  {"en": ["Season 1 skins are leaving.", "They go off sale when the season ends, on February 7 at 00:00 UTC (3 AM in Kuwait). The countdown is on the Skins screen."], "ar": ["أزياء الموسم 1 سترحل.", "يتوقف بيعها مع نهاية الموسم، يوم 7 فبراير الساعة 3 صباحًا بتوقيت الكويت (00:00 UTC). العد التنازلي في شاشة الأزياء."]}]},
+ {"en": "In town", "ar": "في البلدة", "items": [
+  {"en": ["New look.", "The whole town has been repainted, with new gold and Wampum coins."], "ar": ["مظهر جديد.", "البلدة كلها مرسومة من جديد، مع عملات ذهب ووامبوم جديدة."]},
+  {"en": ["Frontier Pass.", "There is no more limit of 10 duels a day."], "ar": ["تذكرة Frontier Pass.", "لم يعد هناك حدّ أقصى من 10 مبارزات في اليوم."]},
+  {"en": ["Saddlebags.", "When a saddlebag gives you enough XP, you now level up right after opening it."], "ar": ["حقائب السرج.", "إذا أعطتك حقيبة السرج ما يكفي من XP، ترتقي إلى المستوى التالي فور فتحها."]}]},
+ {"en": "Also fixed", "ar": "إصلاحات أخرى", "items": [
+  {"en": ["Android navigation bar.", "It no longer hides your energy, your item or your gun."], "ar": ["شريط التنقل في Android.", "لم يعد يخفي طاقتك أو أداتك أو سلاحك."]},
+  {"en": ["Google sign-in and payments on Android.", "They could be lost when switching apps."], "ar": ["تسجيل الدخول بحساب Google والمدفوعات على Android.", "كانت قد تضيع عند التنقل بين التطبيقات."]},
+  {"en": ["iPhone.", "The town could freeze at launch, and old sounds could play when you came back to the game."], "ar": ["iPhone.", "كانت البلدة قد تتجمّد عند التشغيل، وكانت أصوات قديمة قد تعمل عند العودة إلى اللعبة."]},
+  {"en": ["Update recommended.", "Update to get it all. You can still duel players on 1.0.4."], "ar": ["ننصح بالتحديث.", "حدّث اللعبة للحصول على كل الجديد. ما زال بإمكانك مبارزة لاعبي النسخة 1.0.4."]}]}
+ ]},
 {"v": "1.0.4", "date": "2026-12-28",
  "title": {"en": "The Sniper Update", "ar": "تحديث بندقية القنص"},
  "lede": {"en": "A new weapon, rebalanced guns, and a new skin deal every day.", "ar": "سلاح جديد، وأسلحة أكثر توازنًا، وعرض جديد على زيّ كل يوم."},
