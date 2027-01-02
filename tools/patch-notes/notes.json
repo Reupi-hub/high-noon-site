@@ -24,7 +24,7 @@
   {"en": ["Android navigation bar.", "It no longer hides your energy, your item or your gun."], "ar": ["شريط التنقل في Android.", "لم يعد يخفي طاقتك أو أداتك أو سلاحك."]},
   {"en": ["Google sign-in and payments on Android.", "They could be lost when switching apps."], "ar": ["تسجيل الدخول بحساب Google والمدفوعات على Android.", "كانت قد تضيع عند التنقل بين التطبيقات."]},
   {"en": ["iPhone.", "The town could freeze at launch, and old sounds could play when you came back to the game."], "ar": ["iPhone.", "كانت البلدة قد تتجمّد عند التشغيل، وكانت أصوات قديمة قد تعمل عند العودة إلى اللعبة."]},
-  {"en": ["Update recommended.", "Update to get it all. You can still duel players on 1.0.4."], "ar": ["ننصح بالتحديث.", "حدّث اللعبة للحصول على كل الجديد. ما زال بإمكانك مبارزة لاعبي النسخة 1.0.4."]}]}
+  {"en": ["Update required.", "You need 1.0.5 to keep playing."], "ar": ["التحديث مطلوب.", "تحتاج إلى النسخة 1.0.5 لمواصلة اللعب."]}]}
  ]},
 {"v": "1.0.4", "date": "2026-12-28",
  "title": {"en": "The Sniper Update", "ar": "تحديث بندقية القنص"},
